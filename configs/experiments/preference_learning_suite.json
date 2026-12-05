@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "preference_learning_suite_v1",
+  "seed": 329,
+  "grid": {
+    "lambda_cost": [0.1, 0.25, 0.5, 1.0, 2.0, 3.0],
+    "eta_evidence": [0.0, 0.1, 0.5, 1.0, 2.0]
+  },
+  "inverse_temperature": 2.0,
+  "query_budget": 4,
+  "label_counts": [1, 2, 3, 4, 6],
+  "noise_flip_probabilities": [0.0, 0.1, 0.25],
+  "certificates": {
+    "cheap": {"residual_risk": 0.35, "normalized_cost": 0.2, "discriminating_evidence": 0.5},
+    "balanced": {"residual_risk": 0.15, "normalized_cost": 0.5, "discriminating_evidence": 1.0},
+    "evidence": {"residual_risk": 0.05, "normalized_cost": 0.9, "discriminating_evidence": 1.5},
+    "cost_only": {"residual_risk": 0.35, "normalized_cost": 0.8, "discriminating_evidence": 0.5},
+    "signal_only": {"residual_risk": 0.35, "normalized_cost": 0.2, "discriminating_evidence": 1.5},
+    "risky": {"residual_risk": 0.65, "normalized_cost": 0.1, "discriminating_evidence": 0.0}
+  },
+  "elicitation_queries": [
+    ["cheap", "evidence"],
+    ["cheap", "cost_only"],
+    ["cheap", "signal_only"],
+    ["balanced", "evidence"],
+    ["risky", "balanced"],
+    ["signal_only", "evidence"]
+  ],
+  "heldout_queries": [
+    ["risky", "evidence"],
+    ["cost_only", "balanced"],
+    ["cheap", "balanced"],
+    ["cost_only", "signal_only"]
+  ],
+  "policy_candidates": ["cheap", "balanced", "evidence"],
+  "simulated_users": {
+    "cost_sensitive": {"lambda_cost": 3.0, "eta_evidence": 0.1},
+    "evidence_seeking": {"lambda_cost": 0.25, "eta_evidence": 2.0},
+    "balanced_user": {"lambda_cost": 1.0, "eta_evidence": 0.5}
+  },
+  "pooled_user_mixture": ["cost_sensitive", "evidence_seeking", "balanced_user"],
+  "interpretation_boundary": "Simulated-user recovery and elicitation curves under the exact finite-grid Bradley-Terry posterior. Results support CS329H preference-learning claims; they are not human-subject estimates."
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "model_id": "residual_risk_development_v2",
+  "dataset_id": "development_residual_risk_v2",
+  "dataset_sha256": "31e3898072ce670ec0d1b5ad81758404e03d142f22264f2d2377297d953912c8",
+  "accept_risk_ceiling": 0.15,
+  "initial_risk_basis": "Prespecified 0.5 sensitivity setting. Mutation prevalence is not used as an estimate of deployed repair-agent error prevalence.",
+  "fit": {
+    "initial_risk": 0.5,
+    "pass_likelihoods": {
+      "reported_test": {
+        "correct": 0.8,
+        "incorrect": 0.29411764705882354
+      },
+      "scoped_regression": {
+        "correct": 0.8,
+        "incorrect": 0.8333333333333334
+      },
+      "targeted_test": {
+        "correct": 0.8,
+        "incorrect": 0.16666666666666666
+      }
+    },
+    "pass_multipliers": {},
+    "evidence_gains": {
+      "reported_test": 0.7058823529411764,
+      "scoped_regression": 0.16666666666666663,
+      "targeted_test": 0.8333333333333334
+    },
+    "likelihood_posteriors": {
+      "reported_test": {
+        "correct": {
+          "alpha": 4.0,
+          "beta": 1.0,
+          "passes": 3,
+          "failures": 0,
+          "mean": 0.8,
+          "interval_low": 0.472875,
+          "interval_high": 0.987275
+        },
+        "incorrect": {
+          "alpha": 5.0,
+          "beta": 12.0,
+          "passes": 4,
+          "failures": 11,
+          "mean": 0.29411764705882354,
+          "interval_low": 0.132125,
+          "interval_high": 0.484375
+        }
+      },
+      "scoped_regression": {
+        "correct": {
+          "alpha": 4.0,
+          "beta": 1.0,
+          "passes": 3,
+          "failures": 0,
+          "mean": 0.8,
+          "interval_low": 0.472875,
+          "interval_high": 0.987275
+        },
+        "incorrect": {
+          "alpha": 5.0,
+          "beta": 1.0,
+          "passes": 4,
+          "failures": 0,
+          "mean": 0.8333333333333334,
+          "interval_low": 0.549275,
+          "interval_high": 0.989775
+        }
+      },
+      "targeted_test": {
+        "correct": {
+          "alpha": 4.0,
+          "beta": 1.0,
+          "passes": 3,
+          "failures": 0,
+          "mean": 0.8,
+          "interval_low": 0.472875,
+          "interval_high": 0.987275
+        },
+        "incorrect": {
+          "alpha": 1.0,
+          "beta": 5.0,
+          "passes": 0,
+          "failures": 4,
+          "mean": 0.16666666666666666,
+          "interval_low": 0.010225,
+          "interval_high": 0.450725
+        }
+      }
+    },
+    "development_task_ids": [
+      "django__django-11179",
+      "pallets__flask-5014",
+      "pydata__xarray-3677"
+    ],
+    "observation_count": 32,
+    "prior": {
+      "alpha": 1.0,
+      "beta": 1.0
+    }
+  },
+  "risk_path_sensitivity": {
+    "point_posterior_means": {
+      "initial": 0.5,
+      "after_reported_test_pass": 0.26881720430107525,
+      "after_targeted_test_pass": 0.07114399544678428
+    },
+    "conservative_90_percent_marginal_envelope": {
+      "initial": 0.5,
+      "after_reported_test_pass": 0.5060067902846697,
+      "after_targeted_test_pass": 0.4940139439287072
+    },
+    "caveat": "The conservative path combines marginal interval endpoints. It is a sensitivity envelope, not a joint credible interval or conformal guarantee."
+  }
+}

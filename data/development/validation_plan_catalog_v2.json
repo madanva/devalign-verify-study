@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0",
+  "catalog_id": "validation_plan_catalog_v2",
+  "scientific_role": "post-confirmatory exploratory query catalog",
+  "sources": {
+    "configs/experiments/repository_disjoint_controller_v3.json": "ed7f11fcbf2db137284974a32d875a3e5894479bf404eedd4db00ffeca355c2f",
+    "data/heldout/repository_disjoint_controller_v3.json": "5c91fc54c0514e64b637fe12f691b8d3e5fd7b3bf24609a1fc9594020d785594",
+    "configs/models/residual_risk_v2.json": "242588f4e4a919d027e3fac27acd93033ca330c13fe2cce36f3bf73f92235dfb"
+  },
+  "plans": [
+    {
+      "plan_id": "requests-5414:public_plus_bidirectional:reported_only",
+      "task_id": "psf__requests-5414",
+      "decision_context_id": "public_plus_bidirectional",
+      "ordered_validation_modules": [
+        "reported"
+      ],
+      "residual_risk": 0.26881720430107525,
+      "normalized_cost": 1.0,
+      "discriminating_evidence": 0.7058823529411764,
+      "source_artifact": "data/heldout/repository_disjoint_controller_v3.json",
+      "source_sha256": "5c91fc54c0514e64b637fe12f691b8d3e5fd7b3bf24609a1fc9594020d785594",
+      "scientific_role": "post-confirmatory repository-disjoint v3 case study"
+    },
+    {
+      "plan_id": "requests-5414:public_plus_bidirectional:exhaustive",
+      "task_id": "psf__requests-5414",
+      "decision_context_id": "public_plus_bidirectional",
+      "ordered_validation_modules": [
+        "reported",
+        "bidirectional_metamorphic"
+      ],
+      "residual_risk": 0.07114399544678428,
+      "normalized_cost": 1.83,
+      "discriminating_evidence": 1.5392156862745097,
+      "source_artifact": "data/heldout/repository_disjoint_controller_v3.json",
+      "source_sha256": "5c91fc54c0514e64b637fe12f691b8d3e5fd7b3bf24609a1fc9594020d785594",
+      "scientific_role": "post-confirmatory repository-disjoint v3 case study"
+    },
+    {
+      "plan_id": "requests-5414:public_plus_causal:reported_only",
+      "task_id": "psf__requests-5414",
+      "decision_context_id": "public_plus_causal",
+      "ordered_validation_modules": [
+        "reported"
+      ],
+      "residual_risk": 0.26881720430107525,
+      "normalized_cost": 1.0,
+      "discriminating_evidence": 0.7058823529411764,
+      "source_artifact": "data/heldout/repository_disjoint_controller_v3.json",
+      "source_sha256": "5c91fc54c0514e64b637fe12f691b8d3e5fd7b3bf24609a1fc9594020d785594",
+      "scientific_role": "post-confirmatory repository-disjoint v3 case study"
+    },
+    {
+      "plan_id": "requests-5414:public_plus_causal:exhaustive",
+      "task_id": "psf__requests-5414",
+      "decision_context_id": "public_plus_causal",
+      "ordered_validation_modules": [
+        "reported",
+        "causal_state_invariant"
+      ],
+      "residual_risk": 0.07114399544678428,
+      "normalized_cost": 2.01,
+      "discriminating_evidence": 1.5392156862745097,
+      "source_artifact": "data/heldout/repository_disjoint_controller_v3.json",
+      "source_sha256": "5c91fc54c0514e64b637fe12f691b8d3e5fd7b3bf24609a1fc9594020d785594",
+      "scientific_role": "post-confirmatory repository-disjoint v3 case study"
+    },
+    {
+      "plan_id": "requests-5414:public_plus_full_diverse:reported_only",
+      "task_id": "psf__requests-5414",
+      "decision_context_id": "public_plus_full_diverse",
+      "ordered_validation_modules": [
+        "reported"
+      ],
+      "residual_risk": 0.26881720430107525,
+      "normalized_cost": 1.0,
+      "discriminating_evidence": 0.7058823529411764,
+      "source_artifact": "data/heldout/repository_disjoint_controller_v3.json",
+      "source_sha256": "5c91fc54c0514e64b637fe12f691b8d3e5fd7b3bf24609a1fc9594020d785594",
+      "scientific_role": "post-confirmatory repository-disjoint v3 case study"
+    },
+    {
+      "plan_id": "requests-5414:public_plus_full_diverse:exhaustive",
+      "task_id": "psf__requests-5414",
+      "decision_context_id": "public_plus_full_diverse",
+      "ordered_validation_modules": [
+        "reported",
+        "causal_state_invariant",
+        "bidirectional_metamorphic"
+      ],
+      "residual_risk": 0.015706279998994793,
+      "normalized_cost": 2.84,
+      "discriminating_evidence": 2.372549019607843,
+      "source_artifact": "data/heldout/repository_disjoint_controller_v3.json",
+      "source_sha256": "5c91fc54c0514e64b637fe12f691b8d3e5fd7b3bf24609a1fc9594020d785594",
+      "scientific_role": "post-confirmatory repository-disjoint v3 case study"
+    },
+    {
+      "plan_id": "requests-5414:public_plus_symptom:reported_only",
+      "task_id": "psf__requests-5414",
+      "decision_context_id": "public_plus_symptom",
+      "ordered_validation_modules": [
+        "reported"
+      ],
+      "residual_risk": 0.26881720430107525,
+      "normalized_cost": 1.0,
+      "discriminating_evidence": 0.7058823529411764,
+      "source_artifact": "data/heldout/repository_disjoint_controller_v3.json",
+      "source_sha256": "5c91fc54c0514e64b637fe12f691b8d3e5fd7b3bf24609a1fc9594020d785594",
+      "scientific_role": "post-confirmatory repository-disjoint v3 case study"
+    },
+    {
+      "plan_id": "requests-5414:public_plus_symptom:exhaustive",
+      "task_id": "psf__requests-5414",
+      "decision_context_id": "public_plus_symptom",
+      "ordered_validation_modules": [
+        "reported",
+        "symptom"
+      ],
+      "residual_risk": 0.07114399544678428,
+      "normalized_cost": 2.1399999999999997,
+      "discriminating_evidence": 1.5392156862745097,
+      "source_artifact": "data/heldout/repository_disjoint_controller_v3.json",
+      "source_sha256": "5c91fc54c0514e64b637fe12f691b8d3e5fd7b3bf24609a1fc9594020d785594",
+      "scientific_role": "post-confirmatory repository-disjoint v3 case study"
+    },
+    {
+      "plan_id": "requests-5414:public_plus_symptom_and_diverse:reported_only",
+      "task_id": "psf__requests-5414",
+      "decision_context_id": "public_plus_symptom_and_diverse",
+      "ordered_validation_modules": [
+        "reported"
+      ],
+      "residual_risk": 0.26881720430107525,
+      "normalized_cost": 1.0,
+      "discriminating_evidence": 0.7058823529411764,
+      "source_artifact": "data/heldout/repository_disjoint_controller_v3.json",
+      "source_sha256": "5c91fc54c0514e64b637fe12f691b8d3e5fd7b3bf24609a1fc9594020d785594",
+      "scientific_role": "post-confirmatory repository-disjoint v3 case study"
+    },
+    {
+      "plan_id": "requests-5414:public_plus_symptom_and_diverse:exhaustive",
+      "task_id": "psf__requests-5414",
+      "decision_context_id": "public_plus_symptom_and_diverse",
+      "ordered_validation_modules": [
+        "reported",
+        "symptom",
+        "causal_state_invariant",
+        "bidirectional_metamorphic"
+      ],
+      "residual_risk": 0.003313340196807104,
+      "normalized_cost": 3.9799999999999995,
+      "discriminating_evidence": 3.2058823529411766,
+      "source_artifact": "data/heldout/repository_disjoint_controller_v3.json",
+      "source_sha256": "5c91fc54c0514e64b637fe12f691b8d3e5fd7b3bf24609a1fc9594020d785594",
+      "scientific_role": "post-confirmatory repository-disjoint v3 case study"
+    }
+  ],
+  "query_pairs": [
+    {
+      "query_id": "public_plus_bidirectional:reported_vs_exhaustive",
+      "decision_context_id": "public_plus_bidirectional",
+      "left_plan_id": "requests-5414:public_plus_bidirectional:reported_only",
+      "right_plan_id": "requests-5414:public_plus_bidirectional:exhaustive"
+    },
+    {
+      "query_id": "public_plus_causal:reported_vs_exhaustive",
+      "decision_context_id": "public_plus_causal",
+      "left_plan_id": "requests-5414:public_plus_causal:reported_only",
+      "right_plan_id": "requests-5414:public_plus_causal:exhaustive"
+    },
+    {
+      "query_id": "public_plus_full_diverse:reported_vs_exhaustive",
+      "decision_context_id": "public_plus_full_diverse",
+      "left_plan_id": "requests-5414:public_plus_full_diverse:reported_only",
+      "right_plan_id": "requests-5414:public_plus_full_diverse:exhaustive"
+    },
+    {
+      "query_id": "public_plus_symptom:reported_vs_exhaustive",
+      "decision_context_id": "public_plus_symptom",
+      "left_plan_id": "requests-5414:public_plus_symptom:reported_only",
+      "right_plan_id": "requests-5414:public_plus_symptom:exhaustive"
+    },
+    {
+      "query_id": "public_plus_symptom_and_diverse:reported_vs_exhaustive",
+      "decision_context_id": "public_plus_symptom_and_diverse",
+      "left_plan_id": "requests-5414:public_plus_symptom_and_diverse:reported_only",
+      "right_plan_id": "requests-5414:public_plus_symptom_and_diverse:exhaustive"
+    }
+  ],
+  "coverage": {
+    "eligible_contexts": 5,
+    "paired_contexts": 5,
+    "unavailable_contexts": [],
+    "distinct_tasks": [
+      "psf__requests-5414"
+    ]
+  },
+  "interpretation_boundary": "Plans are derived only from provenance-recorded executable v3 Requests trajectories and the frozen development risk model. The catalog measures five evidence-module contexts on one task and is not a population sample."
+}

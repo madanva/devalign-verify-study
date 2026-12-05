@@ -1,0 +1,3060 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "human_preference_study_v3_public",
+  "deidentification": {
+    "participant_ids": "Participants are identified by sequential study labels.",
+    "removed_fields": [
+      "assignment_index",
+      "collection_mode",
+      "consent_acknowledged",
+      "consent_version",
+      "recorded_at_utc",
+      "synthetic_dry_run"
+    ],
+    "free_text": "No participant submitted optional free text."
+  },
+  "participants": [
+    {
+      "schema_version": "2.3",
+      "experiment_id": "human_preference_study_v3",
+      "interface_version": "browser_v8",
+      "participant_id": "P01",
+      "query_budget": 4,
+      "model": {
+        "cost_sensitivity_grid": [
+          0.2,
+          0.35,
+          0.5,
+          0.75,
+          1,
+          1.5,
+          2,
+          3,
+          4,
+          6
+        ],
+        "inverse_temperature": 2,
+        "acquisition": "expected_information_gain",
+        "compiler_confidence_threshold": 0.8
+      },
+      "elicitation_queries": [
+        {
+          "query_id": "seaborn_customer_report_medium_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 3,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.5421667852349304,
+          "expected_information_gain": 0.5083472957967226,
+          "posterior_weights_before": [
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1
+          ],
+          "posterior_weights_after": [
+            0.18343316635850518,
+            0.1826095262741133,
+            0.1811276191720938,
+            0.17569761792206917,
+            0.1624586938862766,
+            0.09222254361881302,
+            0.021986393351349404,
+            0.0004560631938312753,
+            8.373413853222806e-06,
+            2.80909489985834e-09
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "seaborn_shared_report_high_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 3,
+          "extra_cost_units": 4,
+          "predicted_thorough_probability": 0.6236459687416859,
+          "expected_information_gain": 0.37112583976610614,
+          "posterior_weights_before": [
+            0.18343316635850518,
+            0.1826095262741133,
+            0.1811276191720938,
+            0.17569761792206917,
+            0.1624586938862766,
+            0.09222254361881302,
+            0.021986393351349404,
+            0.0004560631938312753,
+            8.373413853222806e-06,
+            2.80909489985834e-09
+          ],
+          "posterior_weights_after": [
+            0.2905629446975917,
+            0.281341499796798,
+            0.25581289017190934,
+            0.14086326756554657,
+            0.031052154571309516,
+            0.0003656427017009843,
+            1.6004840063642974e-06,
+            1.113746171179267e-11,
+            6.859743987607688e-17,
+            2.5897631795546392e-27
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 8
+          }
+        },
+        {
+          "query_id": "seaborn_internal_preview_high_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 4,
+          "predicted_thorough_probability": 0.29428353111420447,
+          "expected_information_gain": 0.12936649305927572,
+          "posterior_weights_before": [
+            0.2905629446975917,
+            0.281341499796798,
+            0.25581289017190934,
+            0.14086326756554657,
+            0.031052154571309516,
+            0.0003656427017009843,
+            1.6004840063642974e-06,
+            1.113746171179267e-11,
+            6.859743987607688e-17,
+            2.5897631795546392e-27
+          ],
+          "posterior_weights_after": [
+            0.5911185339449954,
+            0.296391184802621,
+            0.10361994734792267,
+            0.008609371706216796,
+            0.00026090578757744236,
+            5.640614444504147e-08,
+            4.5223302305816834e-12,
+            1.0557027759692119e-20,
+            2.1812602851324367e-29,
+            9.267186983694406e-47
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 8
+          }
+        },
+        {
+          "query_id": "sklearn_offline_experiment_medium_delay",
+          "task_id": "scikit-learn__scikit-learn-14141",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "scikit-learn__scikit-learn-14141:reported_then_defer",
+          "thorough_plan_id": "scikit-learn__scikit-learn-14141:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.6998125729844112,
+          "expected_information_gain": 0.02158294963794366,
+          "posterior_weights_before": [
+            0.5911185339449954,
+            0.296391184802621,
+            0.10361994734792267,
+            0.008609371706216796,
+            0.00026090578757744236,
+            5.640614444504147e-08,
+            4.5223302305816834e-12,
+            1.0557027759692119e-20,
+            2.1812602851324367e-29,
+            9.267186983694406e-47
+          ],
+          "posterior_weights_after": [
+            0.6491584473610962,
+            0.2734544147462898,
+            0.07403407094132822,
+            0.0033086239847024616,
+            4.4441516846548304e-05,
+            1.4497206770864624e-09,
+            1.5978590385135645e-14,
+            6.848498849893255e-25,
+            2.591806910503565e-35,
+            3.6939208285745775e-56
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Include the joblib package in scikit-learn's dependency report.",
+            "passing_check": "The report lists joblib for a released version of scikit-learn.",
+            "available_next_check": "Check that it also reports the installed joblib version.",
+            "extra_minutes": 4
+          }
+        }
+      ],
+      "heldout_queries": [
+        {
+          "query_id": "requests_internal_tool_heldout",
+          "task_id": "psf__requests-5414",
+          "phase": "heldout",
+          "choice": "thorough",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "psf__requests-5414:reported_then_defer",
+          "thorough_plan_id": "psf__requests-5414:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.7133640816536021,
+          "expected_information_gain": null,
+          "posterior_weights_before": [
+            0.6491584473610962,
+            0.2734544147462898,
+            0.07403407094132822,
+            0.0033086239847024616,
+            4.4441516846548304e-05,
+            1.4497206770864624e-09,
+            1.5978590385135645e-14,
+            6.848498849893255e-25,
+            2.591806910503565e-35,
+            3.6939208285745775e-56
+          ],
+          "posterior_weights_after": [
+            0.6491584473610962,
+            0.2734544147462898,
+            0.07403407094132822,
+            0.0033086239847024616,
+            4.4441516846548304e-05,
+            1.4497206770864624e-09,
+            1.5978590385135645e-14,
+            6.848498849893255e-25,
+            2.591806910503565e-35,
+            3.6939208285745775e-56
+          ],
+          "compiled_action": "ask",
+          "stimulus": {
+            "repair": "Reject invalid web addresses with a hostname that starts with a dot.",
+            "passing_check": "A hostname starting with two dots is rejected.",
+            "available_next_check": "Try a hostname starting with one dot, a nearby case incomplete repairs can miss.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "requests_customer_service_heldout",
+          "task_id": "psf__requests-5414",
+          "phase": "heldout",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "psf__requests-5414:reported_then_defer",
+          "thorough_plan_id": "psf__requests-5414:reported_plus_targeted_then_decide",
+          "impact_score": 4,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.9989382138100185,
+          "expected_information_gain": null,
+          "posterior_weights_before": [
+            0.6491584473610962,
+            0.2734544147462898,
+            0.07403407094132822,
+            0.0033086239847024616,
+            4.4441516846548304e-05,
+            1.4497206770864624e-09,
+            1.5978590385135645e-14,
+            6.848498849893255e-25,
+            2.591806910503565e-35,
+            3.6939208285745775e-56
+          ],
+          "posterior_weights_after": [
+            0.6491584473610962,
+            0.2734544147462898,
+            0.07403407094132822,
+            0.0033086239847024616,
+            4.4441516846548304e-05,
+            1.4497206770864624e-09,
+            1.5978590385135645e-14,
+            6.848498849893255e-25,
+            2.591806910503565e-35,
+            3.6939208285745775e-56
+          ],
+          "compiled_action": "thorough",
+          "stimulus": {
+            "repair": "Reject invalid web addresses with a hostname that starts with a dot.",
+            "passing_check": "A hostname starting with two dots is rejected.",
+            "available_next_check": "Try a hostname starting with one dot, a nearby case incomplete repairs can miss.",
+            "extra_minutes": 4
+          }
+        }
+      ],
+      "final_posterior_weights": [
+        0.6491584473610962,
+        0.2734544147462898,
+        0.07403407094132822,
+        0.0033086239847024616,
+        4.4441516846548304e-05,
+        1.4497206770864624e-09,
+        1.5978590385135645e-14,
+        6.848498849893255e-25,
+        2.591806910503565e-35,
+        3.6939208285745775e-56
+      ],
+      "ratings": {
+        "clarity": 4,
+        "trust": 5,
+        "workflow_fit": 5
+      },
+      "background": {
+        "software_change_experience": "regularly"
+      },
+      "free_response": "",
+      "interpretation_boundary": "Small convenience-sample pilot of contextual validation preference learning. Human choices evaluate preference prediction and policy usability, not patch safety or population preferences."
+    },
+    {
+      "schema_version": "2.3",
+      "experiment_id": "human_preference_study_v3",
+      "interface_version": "browser_v8",
+      "participant_id": "P02",
+      "query_budget": 4,
+      "model": {
+        "cost_sensitivity_grid": [
+          0.2,
+          0.35,
+          0.5,
+          0.75,
+          1,
+          1.5,
+          2,
+          3,
+          4,
+          6
+        ],
+        "inverse_temperature": 2,
+        "acquisition": "expected_information_gain",
+        "compiler_confidence_threshold": 0.8
+      },
+      "elicitation_queries": [
+        {
+          "query_id": "seaborn_customer_report_medium_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 3,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.5421667852349304,
+          "expected_information_gain": 0.5083472957967226,
+          "posterior_weights_before": [
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1
+          ],
+          "posterior_weights_after": [
+            0.18343316635850518,
+            0.1826095262741133,
+            0.1811276191720938,
+            0.17569761792206917,
+            0.1624586938862766,
+            0.09222254361881302,
+            0.021986393351349404,
+            0.0004560631938312753,
+            8.373413853222806e-06,
+            2.80909489985834e-09
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "seaborn_shared_report_high_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 3,
+          "extra_cost_units": 4,
+          "predicted_thorough_probability": 0.6236459687416859,
+          "expected_information_gain": 0.37112583976610614,
+          "posterior_weights_before": [
+            0.18343316635850518,
+            0.1826095262741133,
+            0.1811276191720938,
+            0.17569761792206917,
+            0.1624586938862766,
+            0.09222254361881302,
+            0.021986393351349404,
+            0.0004560631938312753,
+            8.373413853222806e-06,
+            2.80909489985834e-09
+          ],
+          "posterior_weights_after": [
+            0.2905629446975917,
+            0.281341499796798,
+            0.25581289017190934,
+            0.14086326756554657,
+            0.031052154571309516,
+            0.0003656427017009843,
+            1.6004840063642974e-06,
+            1.113746171179267e-11,
+            6.859743987607688e-17,
+            2.5897631795546392e-27
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 8
+          }
+        },
+        {
+          "query_id": "seaborn_internal_preview_high_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "quick",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 4,
+          "predicted_thorough_probability": 0.29428353111420447,
+          "expected_information_gain": 0.12936649305927572,
+          "posterior_weights_before": [
+            0.2905629446975917,
+            0.281341499796798,
+            0.25581289017190934,
+            0.14086326756554657,
+            0.031052154571309516,
+            0.0003656427017009843,
+            1.6004840063642974e-06,
+            1.113746171179267e-11,
+            6.859743987607688e-17,
+            2.5897631795546392e-27
+          ],
+          "posterior_weights_after": [
+            0.16523136466590932,
+            0.2750657861909323,
+            0.31927729634570506,
+            0.1960130978345525,
+            0.0438920949992252,
+            0.000518092064478644,
+            2.267883415054596e-06,
+            1.578177951021894e-11,
+            9.720254932462321e-17,
+            3.6696935578723675e-27
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 8
+          }
+        },
+        {
+          "query_id": "sklearn_offline_experiment_medium_delay",
+          "task_id": "scikit-learn__scikit-learn-14141",
+          "phase": "elicitation",
+          "choice": "quick",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "scikit-learn__scikit-learn-14141:reported_then_defer",
+          "thorough_plan_id": "scikit-learn__scikit-learn-14141:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.522178437647713,
+          "expected_information_gain": 0.07243797033803112,
+          "posterior_weights_before": [
+            0.16523136466590932,
+            0.2750657861909323,
+            0.31927729634570506,
+            0.1960130978345525,
+            0.0438920949992252,
+            0.000518092064478644,
+            2.267883415054596e-06,
+            1.578177951021894e-11,
+            9.720254932462321e-17,
+            3.6696935578723675e-27
+          ],
+          "posterior_weights_after": [
+            0.08004445366698529,
+            0.2039837344927933,
+            0.33409678581050434,
+            0.29989658899098076,
+            0.0809089251462914,
+            0.0010647772974550918,
+            4.734561962563883e-06,
+            3.3027105292979286e-11,
+            2.0342838447778952e-16,
+            7.680050140020968e-27
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Include the joblib package in scikit-learn's dependency report.",
+            "passing_check": "The report lists joblib for a released version of scikit-learn.",
+            "available_next_check": "Check that it also reports the installed joblib version.",
+            "extra_minutes": 4
+          }
+        }
+      ],
+      "heldout_queries": [
+        {
+          "query_id": "requests_customer_service_heldout",
+          "task_id": "psf__requests-5414",
+          "phase": "heldout",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "psf__requests-5414:reported_then_defer",
+          "thorough_plan_id": "psf__requests-5414:reported_plus_targeted_then_decide",
+          "impact_score": 4,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.9952453731506715,
+          "expected_information_gain": null,
+          "posterior_weights_before": [
+            0.08004445366698529,
+            0.2039837344927933,
+            0.33409678581050434,
+            0.29989658899098076,
+            0.0809089251462914,
+            0.0010647772974550918,
+            4.734561962563883e-06,
+            3.3027105292979286e-11,
+            2.0342838447778952e-16,
+            7.680050140020968e-27
+          ],
+          "posterior_weights_after": [
+            0.08004445366698529,
+            0.2039837344927933,
+            0.33409678581050434,
+            0.29989658899098076,
+            0.0809089251462914,
+            0.0010647772974550918,
+            4.734561962563883e-06,
+            3.3027105292979286e-11,
+            2.0342838447778952e-16,
+            7.680050140020968e-27
+          ],
+          "compiled_action": "thorough",
+          "stimulus": {
+            "repair": "Reject invalid web addresses with a hostname that starts with a dot.",
+            "passing_check": "A hostname starting with two dots is rejected.",
+            "available_next_check": "Try a hostname starting with one dot, a nearby case incomplete repairs can miss.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "requests_internal_tool_heldout",
+          "task_id": "psf__requests-5414",
+          "phase": "heldout",
+          "choice": "quick",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "psf__requests-5414:reported_then_defer",
+          "thorough_plan_id": "psf__requests-5414:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.45058628208990764,
+          "expected_information_gain": null,
+          "posterior_weights_before": [
+            0.08004445366698529,
+            0.2039837344927933,
+            0.33409678581050434,
+            0.29989658899098076,
+            0.0809089251462914,
+            0.0010647772974550918,
+            4.734561962563883e-06,
+            3.3027105292979286e-11,
+            2.0342838447778952e-16,
+            7.680050140020968e-27
+          ],
+          "posterior_weights_after": [
+            0.08004445366698529,
+            0.2039837344927933,
+            0.33409678581050434,
+            0.29989658899098076,
+            0.0809089251462914,
+            0.0010647772974550918,
+            4.734561962563883e-06,
+            3.3027105292979286e-11,
+            2.0342838447778952e-16,
+            7.680050140020968e-27
+          ],
+          "compiled_action": "ask",
+          "stimulus": {
+            "repair": "Reject invalid web addresses with a hostname that starts with a dot.",
+            "passing_check": "A hostname starting with two dots is rejected.",
+            "available_next_check": "Try a hostname starting with one dot, a nearby case incomplete repairs can miss.",
+            "extra_minutes": 4
+          }
+        }
+      ],
+      "final_posterior_weights": [
+        0.08004445366698529,
+        0.2039837344927933,
+        0.33409678581050434,
+        0.29989658899098076,
+        0.0809089251462914,
+        0.0010647772974550918,
+        4.734561962563883e-06,
+        3.3027105292979286e-11,
+        2.0342838447778952e-16,
+        7.680050140020968e-27
+      ],
+      "ratings": {
+        "clarity": 4,
+        "trust": 5,
+        "workflow_fit": 3
+      },
+      "background": {
+        "software_change_experience": "sometimes"
+      },
+      "free_response": "",
+      "interpretation_boundary": "Small convenience-sample pilot of contextual validation preference learning. Human choices evaluate preference prediction and policy usability, not patch safety or population preferences."
+    },
+    {
+      "schema_version": "2.3",
+      "experiment_id": "human_preference_study_v3",
+      "interface_version": "browser_v8",
+      "participant_id": "P03",
+      "query_budget": 4,
+      "model": {
+        "cost_sensitivity_grid": [
+          0.2,
+          0.35,
+          0.5,
+          0.75,
+          1,
+          1.5,
+          2,
+          3,
+          4,
+          6
+        ],
+        "inverse_temperature": 2,
+        "acquisition": "expected_information_gain",
+        "compiler_confidence_threshold": 0.8
+      },
+      "elicitation_queries": [
+        {
+          "query_id": "seaborn_customer_report_medium_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 3,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.5421667852349304,
+          "expected_information_gain": 0.5083472957967226,
+          "posterior_weights_before": [
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1
+          ],
+          "posterior_weights_after": [
+            0.18343316635850518,
+            0.1826095262741133,
+            0.1811276191720938,
+            0.17569761792206917,
+            0.1624586938862766,
+            0.09222254361881302,
+            0.021986393351349404,
+            0.0004560631938312753,
+            8.373413853222806e-06,
+            2.80909489985834e-09
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "seaborn_shared_report_high_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 3,
+          "extra_cost_units": 4,
+          "predicted_thorough_probability": 0.6236459687416859,
+          "expected_information_gain": 0.37112583976610614,
+          "posterior_weights_before": [
+            0.18343316635850518,
+            0.1826095262741133,
+            0.1811276191720938,
+            0.17569761792206917,
+            0.1624586938862766,
+            0.09222254361881302,
+            0.021986393351349404,
+            0.0004560631938312753,
+            8.373413853222806e-06,
+            2.80909489985834e-09
+          ],
+          "posterior_weights_after": [
+            0.2905629446975917,
+            0.281341499796798,
+            0.25581289017190934,
+            0.14086326756554657,
+            0.031052154571309516,
+            0.0003656427017009843,
+            1.6004840063642974e-06,
+            1.113746171179267e-11,
+            6.859743987607688e-17,
+            2.5897631795546392e-27
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 8
+          }
+        },
+        {
+          "query_id": "seaborn_internal_preview_high_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "quick",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 4,
+          "predicted_thorough_probability": 0.29428353111420447,
+          "expected_information_gain": 0.12936649305927572,
+          "posterior_weights_before": [
+            0.2905629446975917,
+            0.281341499796798,
+            0.25581289017190934,
+            0.14086326756554657,
+            0.031052154571309516,
+            0.0003656427017009843,
+            1.6004840063642974e-06,
+            1.113746171179267e-11,
+            6.859743987607688e-17,
+            2.5897631795546392e-27
+          ],
+          "posterior_weights_after": [
+            0.16523136466590932,
+            0.2750657861909323,
+            0.31927729634570506,
+            0.1960130978345525,
+            0.0438920949992252,
+            0.000518092064478644,
+            2.267883415054596e-06,
+            1.578177951021894e-11,
+            9.720254932462321e-17,
+            3.6696935578723675e-27
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 8
+          }
+        },
+        {
+          "query_id": "sklearn_offline_experiment_medium_delay",
+          "task_id": "scikit-learn__scikit-learn-14141",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "scikit-learn__scikit-learn-14141:reported_then_defer",
+          "thorough_plan_id": "scikit-learn__scikit-learn-14141:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.522178437647713,
+          "expected_information_gain": 0.07243797033803112,
+          "posterior_weights_before": [
+            0.16523136466590932,
+            0.2750657861909323,
+            0.31927729634570506,
+            0.1960130978345525,
+            0.0438920949992252,
+            0.000518092064478644,
+            2.267883415054596e-06,
+            1.578177951021894e-11,
+            9.720254932462321e-17,
+            3.6696935578723675e-27
+          ],
+          "posterior_weights_after": [
+            0.24318200370193194,
+            0.34010971475798085,
+            0.30571666055761676,
+            0.10095407496378712,
+            0.01001968982317463,
+            1.784545660939966e-05,
+            1.0738898131973657e-08,
+            1.3720580982301056e-15,
+            1.5478740272756923e-22,
+            1.9603438881063508e-36
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Include the joblib package in scikit-learn's dependency report.",
+            "passing_check": "The report lists joblib for a released version of scikit-learn.",
+            "available_next_check": "Check that it also reports the installed joblib version.",
+            "extra_minutes": 4
+          }
+        }
+      ],
+      "heldout_queries": [
+        {
+          "query_id": "requests_internal_tool_heldout",
+          "task_id": "psf__requests-5414",
+          "phase": "heldout",
+          "choice": "thorough",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "psf__requests-5414:reported_then_defer",
+          "thorough_plan_id": "psf__requests-5414:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.5876891388840539,
+          "expected_information_gain": null,
+          "posterior_weights_before": [
+            0.24318200370193194,
+            0.34010971475798085,
+            0.30571666055761676,
+            0.10095407496378712,
+            0.01001968982317463,
+            1.784545660939966e-05,
+            1.0738898131973657e-08,
+            1.3720580982301056e-15,
+            1.5478740272756923e-22,
+            1.9603438881063508e-36
+          ],
+          "posterior_weights_after": [
+            0.24318200370193194,
+            0.34010971475798085,
+            0.30571666055761676,
+            0.10095407496378712,
+            0.01001968982317463,
+            1.784545660939966e-05,
+            1.0738898131973657e-08,
+            1.3720580982301056e-15,
+            1.5478740272756923e-22,
+            1.9603438881063508e-36
+          ],
+          "compiled_action": "ask",
+          "stimulus": {
+            "repair": "Reject invalid web addresses with a hostname that starts with a dot.",
+            "passing_check": "A hostname starting with two dots is rejected.",
+            "available_next_check": "Try a hostname starting with one dot, a nearby case incomplete repairs can miss.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "requests_customer_service_heldout",
+          "task_id": "psf__requests-5414",
+          "phase": "heldout",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "psf__requests-5414:reported_then_defer",
+          "thorough_plan_id": "psf__requests-5414:reported_plus_targeted_then_decide",
+          "impact_score": 4,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.9977425918674018,
+          "expected_information_gain": null,
+          "posterior_weights_before": [
+            0.24318200370193194,
+            0.34010971475798085,
+            0.30571666055761676,
+            0.10095407496378712,
+            0.01001968982317463,
+            1.784545660939966e-05,
+            1.0738898131973657e-08,
+            1.3720580982301056e-15,
+            1.5478740272756923e-22,
+            1.9603438881063508e-36
+          ],
+          "posterior_weights_after": [
+            0.24318200370193194,
+            0.34010971475798085,
+            0.30571666055761676,
+            0.10095407496378712,
+            0.01001968982317463,
+            1.784545660939966e-05,
+            1.0738898131973657e-08,
+            1.3720580982301056e-15,
+            1.5478740272756923e-22,
+            1.9603438881063508e-36
+          ],
+          "compiled_action": "thorough",
+          "stimulus": {
+            "repair": "Reject invalid web addresses with a hostname that starts with a dot.",
+            "passing_check": "A hostname starting with two dots is rejected.",
+            "available_next_check": "Try a hostname starting with one dot, a nearby case incomplete repairs can miss.",
+            "extra_minutes": 4
+          }
+        }
+      ],
+      "final_posterior_weights": [
+        0.24318200370193194,
+        0.34010971475798085,
+        0.30571666055761676,
+        0.10095407496378712,
+        0.01001968982317463,
+        1.784545660939966e-05,
+        1.0738898131973657e-08,
+        1.3720580982301056e-15,
+        1.5478740272756923e-22,
+        1.9603438881063508e-36
+      ],
+      "ratings": {
+        "clarity": 4,
+        "trust": 4,
+        "workflow_fit": 3
+      },
+      "background": {
+        "software_change_experience": "regularly"
+      },
+      "free_response": "",
+      "interpretation_boundary": "Small convenience-sample pilot of contextual validation preference learning. Human choices evaluate preference prediction and policy usability, not patch safety or population preferences."
+    },
+    {
+      "schema_version": "2.3",
+      "experiment_id": "human_preference_study_v3",
+      "interface_version": "browser_v8",
+      "participant_id": "P04",
+      "query_budget": 4,
+      "model": {
+        "cost_sensitivity_grid": [
+          0.2,
+          0.35,
+          0.5,
+          0.75,
+          1,
+          1.5,
+          2,
+          3,
+          4,
+          6
+        ],
+        "inverse_temperature": 2,
+        "acquisition": "expected_information_gain",
+        "compiler_confidence_threshold": 0.8
+      },
+      "elicitation_queries": [
+        {
+          "query_id": "seaborn_customer_report_medium_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 3,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.5421667852349304,
+          "expected_information_gain": 0.5083472957967226,
+          "posterior_weights_before": [
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1
+          ],
+          "posterior_weights_after": [
+            0.18343316635850518,
+            0.1826095262741133,
+            0.1811276191720938,
+            0.17569761792206917,
+            0.1624586938862766,
+            0.09222254361881302,
+            0.021986393351349404,
+            0.0004560631938312753,
+            8.373413853222806e-06,
+            2.80909489985834e-09
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "seaborn_shared_report_high_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 3,
+          "extra_cost_units": 4,
+          "predicted_thorough_probability": 0.6236459687416859,
+          "expected_information_gain": 0.37112583976610614,
+          "posterior_weights_before": [
+            0.18343316635850518,
+            0.1826095262741133,
+            0.1811276191720938,
+            0.17569761792206917,
+            0.1624586938862766,
+            0.09222254361881302,
+            0.021986393351349404,
+            0.0004560631938312753,
+            8.373413853222806e-06,
+            2.80909489985834e-09
+          ],
+          "posterior_weights_after": [
+            0.2905629446975917,
+            0.281341499796798,
+            0.25581289017190934,
+            0.14086326756554657,
+            0.031052154571309516,
+            0.0003656427017009843,
+            1.6004840063642974e-06,
+            1.113746171179267e-11,
+            6.859743987607688e-17,
+            2.5897631795546392e-27
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 8
+          }
+        },
+        {
+          "query_id": "seaborn_internal_preview_high_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 4,
+          "predicted_thorough_probability": 0.29428353111420447,
+          "expected_information_gain": 0.12936649305927572,
+          "posterior_weights_before": [
+            0.2905629446975917,
+            0.281341499796798,
+            0.25581289017190934,
+            0.14086326756554657,
+            0.031052154571309516,
+            0.0003656427017009843,
+            1.6004840063642974e-06,
+            1.113746171179267e-11,
+            6.859743987607688e-17,
+            2.5897631795546392e-27
+          ],
+          "posterior_weights_after": [
+            0.5911185339449954,
+            0.296391184802621,
+            0.10361994734792267,
+            0.008609371706216796,
+            0.00026090578757744236,
+            5.640614444504147e-08,
+            4.5223302305816834e-12,
+            1.0557027759692119e-20,
+            2.1812602851324367e-29,
+            9.267186983694406e-47
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 8
+          }
+        },
+        {
+          "query_id": "sklearn_offline_experiment_medium_delay",
+          "task_id": "scikit-learn__scikit-learn-14141",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "scikit-learn__scikit-learn-14141:reported_then_defer",
+          "thorough_plan_id": "scikit-learn__scikit-learn-14141:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.6998125729844112,
+          "expected_information_gain": 0.02158294963794366,
+          "posterior_weights_before": [
+            0.5911185339449954,
+            0.296391184802621,
+            0.10361994734792267,
+            0.008609371706216796,
+            0.00026090578757744236,
+            5.640614444504147e-08,
+            4.5223302305816834e-12,
+            1.0557027759692119e-20,
+            2.1812602851324367e-29,
+            9.267186983694406e-47
+          ],
+          "posterior_weights_after": [
+            0.6491584473610962,
+            0.2734544147462898,
+            0.07403407094132822,
+            0.0033086239847024616,
+            4.4441516846548304e-05,
+            1.4497206770864624e-09,
+            1.5978590385135645e-14,
+            6.848498849893255e-25,
+            2.591806910503565e-35,
+            3.6939208285745775e-56
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Include the joblib package in scikit-learn's dependency report.",
+            "passing_check": "The report lists joblib for a released version of scikit-learn.",
+            "available_next_check": "Check that it also reports the installed joblib version.",
+            "extra_minutes": 4
+          }
+        }
+      ],
+      "heldout_queries": [
+        {
+          "query_id": "requests_internal_tool_heldout",
+          "task_id": "psf__requests-5414",
+          "phase": "heldout",
+          "choice": "thorough",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "psf__requests-5414:reported_then_defer",
+          "thorough_plan_id": "psf__requests-5414:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.7133640816536021,
+          "expected_information_gain": null,
+          "posterior_weights_before": [
+            0.6491584473610962,
+            0.2734544147462898,
+            0.07403407094132822,
+            0.0033086239847024616,
+            4.4441516846548304e-05,
+            1.4497206770864624e-09,
+            1.5978590385135645e-14,
+            6.848498849893255e-25,
+            2.591806910503565e-35,
+            3.6939208285745775e-56
+          ],
+          "posterior_weights_after": [
+            0.6491584473610962,
+            0.2734544147462898,
+            0.07403407094132822,
+            0.0033086239847024616,
+            4.4441516846548304e-05,
+            1.4497206770864624e-09,
+            1.5978590385135645e-14,
+            6.848498849893255e-25,
+            2.591806910503565e-35,
+            3.6939208285745775e-56
+          ],
+          "compiled_action": "ask",
+          "stimulus": {
+            "repair": "Reject invalid web addresses with a hostname that starts with a dot.",
+            "passing_check": "A hostname starting with two dots is rejected.",
+            "available_next_check": "Try a hostname starting with one dot, a nearby case incomplete repairs can miss.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "requests_customer_service_heldout",
+          "task_id": "psf__requests-5414",
+          "phase": "heldout",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "psf__requests-5414:reported_then_defer",
+          "thorough_plan_id": "psf__requests-5414:reported_plus_targeted_then_decide",
+          "impact_score": 4,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.9989382138100185,
+          "expected_information_gain": null,
+          "posterior_weights_before": [
+            0.6491584473610962,
+            0.2734544147462898,
+            0.07403407094132822,
+            0.0033086239847024616,
+            4.4441516846548304e-05,
+            1.4497206770864624e-09,
+            1.5978590385135645e-14,
+            6.848498849893255e-25,
+            2.591806910503565e-35,
+            3.6939208285745775e-56
+          ],
+          "posterior_weights_after": [
+            0.6491584473610962,
+            0.2734544147462898,
+            0.07403407094132822,
+            0.0033086239847024616,
+            4.4441516846548304e-05,
+            1.4497206770864624e-09,
+            1.5978590385135645e-14,
+            6.848498849893255e-25,
+            2.591806910503565e-35,
+            3.6939208285745775e-56
+          ],
+          "compiled_action": "thorough",
+          "stimulus": {
+            "repair": "Reject invalid web addresses with a hostname that starts with a dot.",
+            "passing_check": "A hostname starting with two dots is rejected.",
+            "available_next_check": "Try a hostname starting with one dot, a nearby case incomplete repairs can miss.",
+            "extra_minutes": 4
+          }
+        }
+      ],
+      "final_posterior_weights": [
+        0.6491584473610962,
+        0.2734544147462898,
+        0.07403407094132822,
+        0.0033086239847024616,
+        4.4441516846548304e-05,
+        1.4497206770864624e-09,
+        1.5978590385135645e-14,
+        6.848498849893255e-25,
+        2.591806910503565e-35,
+        3.6939208285745775e-56
+      ],
+      "ratings": {
+        "clarity": 4,
+        "trust": 5,
+        "workflow_fit": 4
+      },
+      "background": {
+        "software_change_experience": "regularly"
+      },
+      "free_response": "",
+      "interpretation_boundary": "Small convenience-sample pilot of contextual validation preference learning. Human choices evaluate preference prediction and policy usability, not patch safety or population preferences."
+    },
+    {
+      "schema_version": "2.3",
+      "experiment_id": "human_preference_study_v3",
+      "interface_version": "browser_v8",
+      "participant_id": "P05",
+      "query_budget": 4,
+      "model": {
+        "cost_sensitivity_grid": [
+          0.2,
+          0.35,
+          0.5,
+          0.75,
+          1,
+          1.5,
+          2,
+          3,
+          4,
+          6
+        ],
+        "inverse_temperature": 2,
+        "acquisition": "expected_information_gain",
+        "compiler_confidence_threshold": 0.8
+      },
+      "elicitation_queries": [
+        {
+          "query_id": "seaborn_customer_report_medium_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 3,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.5421667852349304,
+          "expected_information_gain": 0.5083472957967226,
+          "posterior_weights_before": [
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1
+          ],
+          "posterior_weights_after": [
+            0.18343316635850518,
+            0.1826095262741133,
+            0.1811276191720938,
+            0.17569761792206917,
+            0.1624586938862766,
+            0.09222254361881302,
+            0.021986393351349404,
+            0.0004560631938312753,
+            8.373413853222806e-06,
+            2.80909489985834e-09
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "seaborn_shared_report_high_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 3,
+          "extra_cost_units": 4,
+          "predicted_thorough_probability": 0.6236459687416859,
+          "expected_information_gain": 0.37112583976610614,
+          "posterior_weights_before": [
+            0.18343316635850518,
+            0.1826095262741133,
+            0.1811276191720938,
+            0.17569761792206917,
+            0.1624586938862766,
+            0.09222254361881302,
+            0.021986393351349404,
+            0.0004560631938312753,
+            8.373413853222806e-06,
+            2.80909489985834e-09
+          ],
+          "posterior_weights_after": [
+            0.2905629446975917,
+            0.281341499796798,
+            0.25581289017190934,
+            0.14086326756554657,
+            0.031052154571309516,
+            0.0003656427017009843,
+            1.6004840063642974e-06,
+            1.113746171179267e-11,
+            6.859743987607688e-17,
+            2.5897631795546392e-27
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 8
+          }
+        },
+        {
+          "query_id": "seaborn_internal_preview_high_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "quick",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 4,
+          "predicted_thorough_probability": 0.29428353111420447,
+          "expected_information_gain": 0.12936649305927572,
+          "posterior_weights_before": [
+            0.2905629446975917,
+            0.281341499796798,
+            0.25581289017190934,
+            0.14086326756554657,
+            0.031052154571309516,
+            0.0003656427017009843,
+            1.6004840063642974e-06,
+            1.113746171179267e-11,
+            6.859743987607688e-17,
+            2.5897631795546392e-27
+          ],
+          "posterior_weights_after": [
+            0.16523136466590932,
+            0.2750657861909323,
+            0.31927729634570506,
+            0.1960130978345525,
+            0.0438920949992252,
+            0.000518092064478644,
+            2.267883415054596e-06,
+            1.578177951021894e-11,
+            9.720254932462321e-17,
+            3.6696935578723675e-27
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 8
+          }
+        },
+        {
+          "query_id": "sklearn_offline_experiment_medium_delay",
+          "task_id": "scikit-learn__scikit-learn-14141",
+          "phase": "elicitation",
+          "choice": "quick",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "scikit-learn__scikit-learn-14141:reported_then_defer",
+          "thorough_plan_id": "scikit-learn__scikit-learn-14141:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.522178437647713,
+          "expected_information_gain": 0.07243797033803112,
+          "posterior_weights_before": [
+            0.16523136466590932,
+            0.2750657861909323,
+            0.31927729634570506,
+            0.1960130978345525,
+            0.0438920949992252,
+            0.000518092064478644,
+            2.267883415054596e-06,
+            1.578177951021894e-11,
+            9.720254932462321e-17,
+            3.6696935578723675e-27
+          ],
+          "posterior_weights_after": [
+            0.08004445366698529,
+            0.2039837344927933,
+            0.33409678581050434,
+            0.29989658899098076,
+            0.0809089251462914,
+            0.0010647772974550918,
+            4.734561962563883e-06,
+            3.3027105292979286e-11,
+            2.0342838447778952e-16,
+            7.680050140020968e-27
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Include the joblib package in scikit-learn's dependency report.",
+            "passing_check": "The report lists joblib for a released version of scikit-learn.",
+            "available_next_check": "Check that it also reports the installed joblib version.",
+            "extra_minutes": 4
+          }
+        }
+      ],
+      "heldout_queries": [
+        {
+          "query_id": "requests_customer_service_heldout",
+          "task_id": "psf__requests-5414",
+          "phase": "heldout",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "psf__requests-5414:reported_then_defer",
+          "thorough_plan_id": "psf__requests-5414:reported_plus_targeted_then_decide",
+          "impact_score": 4,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.9952453731506715,
+          "expected_information_gain": null,
+          "posterior_weights_before": [
+            0.08004445366698529,
+            0.2039837344927933,
+            0.33409678581050434,
+            0.29989658899098076,
+            0.0809089251462914,
+            0.0010647772974550918,
+            4.734561962563883e-06,
+            3.3027105292979286e-11,
+            2.0342838447778952e-16,
+            7.680050140020968e-27
+          ],
+          "posterior_weights_after": [
+            0.08004445366698529,
+            0.2039837344927933,
+            0.33409678581050434,
+            0.29989658899098076,
+            0.0809089251462914,
+            0.0010647772974550918,
+            4.734561962563883e-06,
+            3.3027105292979286e-11,
+            2.0342838447778952e-16,
+            7.680050140020968e-27
+          ],
+          "compiled_action": "thorough",
+          "stimulus": {
+            "repair": "Reject invalid web addresses with a hostname that starts with a dot.",
+            "passing_check": "A hostname starting with two dots is rejected.",
+            "available_next_check": "Try a hostname starting with one dot, a nearby case incomplete repairs can miss.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "requests_internal_tool_heldout",
+          "task_id": "psf__requests-5414",
+          "phase": "heldout",
+          "choice": "thorough",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "psf__requests-5414:reported_then_defer",
+          "thorough_plan_id": "psf__requests-5414:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.45058628208990764,
+          "expected_information_gain": null,
+          "posterior_weights_before": [
+            0.08004445366698529,
+            0.2039837344927933,
+            0.33409678581050434,
+            0.29989658899098076,
+            0.0809089251462914,
+            0.0010647772974550918,
+            4.734561962563883e-06,
+            3.3027105292979286e-11,
+            2.0342838447778952e-16,
+            7.680050140020968e-27
+          ],
+          "posterior_weights_after": [
+            0.08004445366698529,
+            0.2039837344927933,
+            0.33409678581050434,
+            0.29989658899098076,
+            0.0809089251462914,
+            0.0010647772974550918,
+            4.734561962563883e-06,
+            3.3027105292979286e-11,
+            2.0342838447778952e-16,
+            7.680050140020968e-27
+          ],
+          "compiled_action": "ask",
+          "stimulus": {
+            "repair": "Reject invalid web addresses with a hostname that starts with a dot.",
+            "passing_check": "A hostname starting with two dots is rejected.",
+            "available_next_check": "Try a hostname starting with one dot, a nearby case incomplete repairs can miss.",
+            "extra_minutes": 4
+          }
+        }
+      ],
+      "final_posterior_weights": [
+        0.08004445366698529,
+        0.2039837344927933,
+        0.33409678581050434,
+        0.29989658899098076,
+        0.0809089251462914,
+        0.0010647772974550918,
+        4.734561962563883e-06,
+        3.3027105292979286e-11,
+        2.0342838447778952e-16,
+        7.680050140020968e-27
+      ],
+      "ratings": {
+        "clarity": 4,
+        "trust": 3,
+        "workflow_fit": 2
+      },
+      "background": {
+        "software_change_experience": "regularly"
+      },
+      "free_response": "",
+      "interpretation_boundary": "Small convenience-sample pilot of contextual validation preference learning. Human choices evaluate preference prediction and policy usability, not patch safety or population preferences."
+    },
+    {
+      "schema_version": "2.3",
+      "experiment_id": "human_preference_study_v3",
+      "interface_version": "browser_v8",
+      "participant_id": "P06",
+      "query_budget": 4,
+      "model": {
+        "cost_sensitivity_grid": [
+          0.2,
+          0.35,
+          0.5,
+          0.75,
+          1,
+          1.5,
+          2,
+          3,
+          4,
+          6
+        ],
+        "inverse_temperature": 2,
+        "acquisition": "expected_information_gain",
+        "compiler_confidence_threshold": 0.8
+      },
+      "elicitation_queries": [
+        {
+          "query_id": "seaborn_customer_report_medium_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 3,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.5421667852349304,
+          "expected_information_gain": 0.5083472957967226,
+          "posterior_weights_before": [
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1
+          ],
+          "posterior_weights_after": [
+            0.18343316635850518,
+            0.1826095262741133,
+            0.1811276191720938,
+            0.17569761792206917,
+            0.1624586938862766,
+            0.09222254361881302,
+            0.021986393351349404,
+            0.0004560631938312753,
+            8.373413853222806e-06,
+            2.80909489985834e-09
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "seaborn_shared_report_high_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "quick",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 3,
+          "extra_cost_units": 4,
+          "predicted_thorough_probability": 0.6236459687416859,
+          "expected_information_gain": 0.37112583976610614,
+          "posterior_weights_before": [
+            0.18343316635850518,
+            0.1826095262741133,
+            0.1811276191720938,
+            0.17569761792206917,
+            0.1624586938862766,
+            0.09222254361881302,
+            0.021986393351349404,
+            0.0004560631938312753,
+            8.373413853222806e-06,
+            2.80909489985834e-09
+          ],
+          "posterior_weights_after": [
+            0.0059113415756445525,
+            0.019003474101733513,
+            0.057368699870266,
+            0.23342066688463012,
+            0.38020887510813567,
+            0.24443610106771013,
+            0.058416792142345686,
+            0.0012117930166992662,
+            2.2248768865804592e-05,
+            7.463969205979601e-09
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 8
+          }
+        },
+        {
+          "query_id": "sklearn_shared_pipeline_medium_delay",
+          "task_id": "scikit-learn__scikit-learn-14141",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "scikit-learn__scikit-learn-14141:reported_then_defer",
+          "thorough_plan_id": "scikit-learn__scikit-learn-14141:reported_plus_targeted_then_decide",
+          "impact_score": 2,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.46483682594956893,
+          "expected_information_gain": 0.16995246618792725,
+          "posterior_weights_before": [
+            0.0059113415756445525,
+            0.019003474101733513,
+            0.057368699870266,
+            0.23342066688463012,
+            0.38020887510813567,
+            0.24443610106771013,
+            0.058416792142345686,
+            0.0012117930166992662,
+            2.2248768865804592e-05,
+            7.463969205979601e-09
+          ],
+          "posterior_weights_after": [
+            0.0122189536049196,
+            0.0380555131043407,
+            0.10870520662793298,
+            0.36710555495889013,
+            0.4089702599739648,
+            0.06268328124701092,
+            0.0022603559574646995,
+            8.742313938193754e-07,
+            2.940823810948512e-10,
+            3.309631740888403e-17
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Include the joblib package in scikit-learn's dependency report.",
+            "passing_check": "The report lists joblib for a released version of scikit-learn.",
+            "available_next_check": "Check that it also reports the installed joblib version.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "sklearn_offline_experiment_medium_delay",
+          "task_id": "scikit-learn__scikit-learn-14141",
+          "phase": "elicitation",
+          "choice": "quick",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "scikit-learn__scikit-learn-14141:reported_then_defer",
+          "thorough_plan_id": "scikit-learn__scikit-learn-14141:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.23692731746854698,
+          "expected_information_gain": 0.07198543689045167,
+          "posterior_weights_before": [
+            0.0122189536049196,
+            0.0380555131043407,
+            0.10870520662793298,
+            0.36710555495889013,
+            0.4089702599739648,
+            0.06268328124701092,
+            0.0022603559574646995,
+            8.742313938193754e-07,
+            2.940823810948512e-10,
+            3.309631740888403e-17
+          ],
+          "posterior_weights_after": [
+            0.0037065734311588876,
+            0.017671620791259165,
+            0.07122860581727893,
+            0.35170393510235926,
+            0.472064874305175,
+            0.08066839240684268,
+            0.0029548521400372574,
+            1.1456204966966695e-06,
+            3.85392038385527e-10,
+            4.337243116849189e-17
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Include the joblib package in scikit-learn's dependency report.",
+            "passing_check": "The report lists joblib for a released version of scikit-learn.",
+            "available_next_check": "Check that it also reports the installed joblib version.",
+            "extra_minutes": 4
+          }
+        }
+      ],
+      "heldout_queries": [
+        {
+          "query_id": "requests_internal_tool_heldout",
+          "task_id": "psf__requests-5414",
+          "phase": "heldout",
+          "choice": "quick",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "psf__requests-5414:reported_then_defer",
+          "thorough_plan_id": "psf__requests-5414:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.20219018339744976,
+          "expected_information_gain": null,
+          "posterior_weights_before": [
+            0.0037065734311588876,
+            0.017671620791259165,
+            0.07122860581727893,
+            0.35170393510235926,
+            0.472064874305175,
+            0.08066839240684268,
+            0.0029548521400372574,
+            1.1456204966966695e-06,
+            3.85392038385527e-10,
+            4.337243116849189e-17
+          ],
+          "posterior_weights_after": [
+            0.0037065734311588876,
+            0.017671620791259165,
+            0.07122860581727893,
+            0.35170393510235926,
+            0.472064874305175,
+            0.08066839240684268,
+            0.0029548521400372574,
+            1.1456204966966695e-06,
+            3.85392038385527e-10,
+            4.337243116849189e-17
+          ],
+          "compiled_action": "ask",
+          "stimulus": {
+            "repair": "Reject invalid web addresses with a hostname that starts with a dot.",
+            "passing_check": "A hostname starting with two dots is rejected.",
+            "available_next_check": "Try a hostname starting with one dot, a nearby case incomplete repairs can miss.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "requests_customer_service_heldout",
+          "task_id": "psf__requests-5414",
+          "phase": "heldout",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "psf__requests-5414:reported_then_defer",
+          "thorough_plan_id": "psf__requests-5414:reported_plus_targeted_then_decide",
+          "impact_score": 4,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.9778580865275501,
+          "expected_information_gain": null,
+          "posterior_weights_before": [
+            0.0037065734311588876,
+            0.017671620791259165,
+            0.07122860581727893,
+            0.35170393510235926,
+            0.472064874305175,
+            0.08066839240684268,
+            0.0029548521400372574,
+            1.1456204966966695e-06,
+            3.85392038385527e-10,
+            4.337243116849189e-17
+          ],
+          "posterior_weights_after": [
+            0.0037065734311588876,
+            0.017671620791259165,
+            0.07122860581727893,
+            0.35170393510235926,
+            0.472064874305175,
+            0.08066839240684268,
+            0.0029548521400372574,
+            1.1456204966966695e-06,
+            3.85392038385527e-10,
+            4.337243116849189e-17
+          ],
+          "compiled_action": "thorough",
+          "stimulus": {
+            "repair": "Reject invalid web addresses with a hostname that starts with a dot.",
+            "passing_check": "A hostname starting with two dots is rejected.",
+            "available_next_check": "Try a hostname starting with one dot, a nearby case incomplete repairs can miss.",
+            "extra_minutes": 4
+          }
+        }
+      ],
+      "final_posterior_weights": [
+        0.0037065734311588876,
+        0.017671620791259165,
+        0.07122860581727893,
+        0.35170393510235926,
+        0.472064874305175,
+        0.08066839240684268,
+        0.0029548521400372574,
+        1.1456204966966695e-06,
+        3.85392038385527e-10,
+        4.337243116849189e-17
+      ],
+      "ratings": {
+        "clarity": 4,
+        "trust": 5,
+        "workflow_fit": 5
+      },
+      "background": {
+        "software_change_experience": "regularly"
+      },
+      "free_response": "",
+      "interpretation_boundary": "Small convenience-sample pilot of contextual validation preference learning. Human choices evaluate preference prediction and policy usability, not patch safety or population preferences."
+    },
+    {
+      "schema_version": "2.3",
+      "experiment_id": "human_preference_study_v3",
+      "interface_version": "browser_v8",
+      "participant_id": "P07",
+      "query_budget": 4,
+      "model": {
+        "cost_sensitivity_grid": [
+          0.2,
+          0.35,
+          0.5,
+          0.75,
+          1,
+          1.5,
+          2,
+          3,
+          4,
+          6
+        ],
+        "inverse_temperature": 2,
+        "acquisition": "expected_information_gain",
+        "compiler_confidence_threshold": 0.8
+      },
+      "elicitation_queries": [
+        {
+          "query_id": "seaborn_customer_report_medium_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "quick",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 3,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.5421667852349304,
+          "expected_information_gain": 0.5083472957967226,
+          "posterior_weights_before": [
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1
+          ],
+          "posterior_weights_after": [
+            0.0011983182352258404,
+            0.0021736740686258147,
+            0.003928550699695501,
+            0.010358766390923063,
+            0.02603632025327933,
+            0.10921007560724218,
+            0.19238383096120504,
+            0.21788008049071575,
+            0.21841023540513757,
+            0.21842014788794992
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "sklearn_high_impact_service_low_delay",
+          "task_id": "scikit-learn__scikit-learn-14141",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "scikit-learn__scikit-learn-14141:reported_then_defer",
+          "thorough_plan_id": "scikit-learn__scikit-learn-14141:reported_plus_targeted_then_decide",
+          "impact_score": 4,
+          "extra_cost_units": 1,
+          "predicted_thorough_probability": 0.6460545857465682,
+          "expected_information_gain": 0.3768528021690076,
+          "posterior_weights_before": [
+            0.0011983182352258404,
+            0.0021736740686258147,
+            0.003928550699695501,
+            0.010358766390923063,
+            0.02603632025327933,
+            0.10921007560724218,
+            0.19238383096120504,
+            0.21788008049071575,
+            0.21841023540513757,
+            0.21842014788794992
+          ],
+          "posterior_weights_after": [
+            0.0018538972736086786,
+            0.003362264902569961,
+            0.006075294062579339,
+            0.016009817471789794,
+            0.040200848067497026,
+            0.16791019094217347,
+            0.29242664498063864,
+            0.29704632159532296,
+            0.16903388678276074,
+            0.006080833921059471
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Include the joblib package in scikit-learn's dependency report.",
+            "passing_check": "The report lists joblib for a released version of scikit-learn.",
+            "available_next_check": "Check that it also reports the installed joblib version.",
+            "extra_minutes": 2
+          }
+        },
+        {
+          "query_id": "seaborn_public_release_low_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 3,
+          "extra_cost_units": 1,
+          "predicted_thorough_probability": 0.6527419385721452,
+          "expected_information_gain": 0.23411056264923974,
+          "posterior_weights_before": [
+            0.0018538972736086786,
+            0.003362264902569961,
+            0.006075294062579339,
+            0.016009817471789794,
+            0.040200848067497026,
+            0.16791019094217347,
+            0.29242664498063864,
+            0.29704632159532296,
+            0.16903388678276074,
+            0.006080833921059471
+          ],
+          "posterior_weights_after": [
+            0.0028297049142333368,
+            0.0051254025549856315,
+            0.009245051786159005,
+            0.024257547416575112,
+            0.060479930644348416,
+            0.2450384969459881,
+            0.39459473829006003,
+            0.22753733446720423,
+            0.030868758439724246,
+            2.303454072179254e-05
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 2
+          }
+        },
+        {
+          "query_id": "sklearn_production_pipeline_low_delay",
+          "task_id": "scikit-learn__scikit-learn-14141",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "scikit-learn__scikit-learn-14141:reported_then_defer",
+          "thorough_plan_id": "scikit-learn__scikit-learn-14141:reported_plus_targeted_then_decide",
+          "impact_score": 2,
+          "extra_cost_units": 1,
+          "predicted_thorough_probability": 0.4963052857644729,
+          "expected_information_gain": 0.15952876519671844,
+          "posterior_weights_before": [
+            0.0028297049142333368,
+            0.0051254025549856315,
+            0.009245051786159005,
+            0.024257547416575112,
+            0.060479930644348416,
+            0.2450384969459881,
+            0.39459473829006003,
+            0.22753733446720423,
+            0.030868758439724246,
+            2.303454072179254e-05
+          ],
+          "posterior_weights_after": [
+            0.005549897109321133,
+            0.009959768780197074,
+            0.017744314608826993,
+            0.045168598160796415,
+            0.10733423099815056,
+            0.36094214674952807,
+            0.39753227459813845,
+            0.054650063006756275,
+            0.0011186904240013432,
+            1.5564283633187704e-08
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Include the joblib package in scikit-learn's dependency report.",
+            "passing_check": "The report lists joblib for a released version of scikit-learn.",
+            "available_next_check": "Check that it also reports the installed joblib version.",
+            "extra_minutes": 2
+          }
+        }
+      ],
+      "heldout_queries": [
+        {
+          "query_id": "requests_internal_tool_heldout",
+          "task_id": "psf__requests-5414",
+          "phase": "heldout",
+          "choice": "quick",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "psf__requests-5414:reported_then_defer",
+          "thorough_plan_id": "psf__requests-5414:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.05198764992880613,
+          "expected_information_gain": null,
+          "posterior_weights_before": [
+            0.005549897109321133,
+            0.009959768780197074,
+            0.017744314608826993,
+            0.045168598160796415,
+            0.10733423099815056,
+            0.36094214674952807,
+            0.39753227459813845,
+            0.054650063006756275,
+            0.0011186904240013432,
+            1.5564283633187704e-08
+          ],
+          "posterior_weights_after": [
+            0.005549897109321133,
+            0.009959768780197074,
+            0.017744314608826993,
+            0.045168598160796415,
+            0.10733423099815056,
+            0.36094214674952807,
+            0.39753227459813845,
+            0.054650063006756275,
+            0.0011186904240013432,
+            1.5564283633187704e-08
+          ],
+          "compiled_action": "quick",
+          "stimulus": {
+            "repair": "Reject invalid web addresses with a hostname that starts with a dot.",
+            "passing_check": "A hostname starting with two dots is rejected.",
+            "available_next_check": "Try a hostname starting with one dot, a nearby case incomplete repairs can miss.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "requests_customer_service_heldout",
+          "task_id": "psf__requests-5414",
+          "phase": "heldout",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "psf__requests-5414:reported_then_defer",
+          "thorough_plan_id": "psf__requests-5414:reported_plus_targeted_then_decide",
+          "impact_score": 4,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.7011286691532124,
+          "expected_information_gain": null,
+          "posterior_weights_before": [
+            0.005549897109321133,
+            0.009959768780197074,
+            0.017744314608826993,
+            0.045168598160796415,
+            0.10733423099815056,
+            0.36094214674952807,
+            0.39753227459813845,
+            0.054650063006756275,
+            0.0011186904240013432,
+            1.5564283633187704e-08
+          ],
+          "posterior_weights_after": [
+            0.005549897109321133,
+            0.009959768780197074,
+            0.017744314608826993,
+            0.045168598160796415,
+            0.10733423099815056,
+            0.36094214674952807,
+            0.39753227459813845,
+            0.054650063006756275,
+            0.0011186904240013432,
+            1.5564283633187704e-08
+          ],
+          "compiled_action": "ask",
+          "stimulus": {
+            "repair": "Reject invalid web addresses with a hostname that starts with a dot.",
+            "passing_check": "A hostname starting with two dots is rejected.",
+            "available_next_check": "Try a hostname starting with one dot, a nearby case incomplete repairs can miss.",
+            "extra_minutes": 4
+          }
+        }
+      ],
+      "final_posterior_weights": [
+        0.005549897109321133,
+        0.009959768780197074,
+        0.017744314608826993,
+        0.045168598160796415,
+        0.10733423099815056,
+        0.36094214674952807,
+        0.39753227459813845,
+        0.054650063006756275,
+        0.0011186904240013432,
+        1.5564283633187704e-08
+      ],
+      "ratings": {
+        "clarity": 4,
+        "trust": 5,
+        "workflow_fit": 4
+      },
+      "background": {
+        "software_change_experience": "regularly"
+      },
+      "free_response": "",
+      "interpretation_boundary": "Small convenience-sample pilot of contextual validation preference learning. Human choices evaluate preference prediction and policy usability, not patch safety or population preferences."
+    },
+    {
+      "schema_version": "2.3",
+      "experiment_id": "human_preference_study_v3",
+      "interface_version": "browser_v8",
+      "participant_id": "P08",
+      "query_budget": 4,
+      "model": {
+        "cost_sensitivity_grid": [
+          0.2,
+          0.35,
+          0.5,
+          0.75,
+          1,
+          1.5,
+          2,
+          3,
+          4,
+          6
+        ],
+        "inverse_temperature": 2,
+        "acquisition": "expected_information_gain",
+        "compiler_confidence_threshold": 0.8
+      },
+      "elicitation_queries": [
+        {
+          "query_id": "seaborn_customer_report_medium_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 3,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.5421667852349304,
+          "expected_information_gain": 0.5083472957967226,
+          "posterior_weights_before": [
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1
+          ],
+          "posterior_weights_after": [
+            0.18343316635850518,
+            0.1826095262741133,
+            0.1811276191720938,
+            0.17569761792206917,
+            0.1624586938862766,
+            0.09222254361881302,
+            0.021986393351349404,
+            0.0004560631938312753,
+            8.373413853222806e-06,
+            2.80909489985834e-09
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "seaborn_shared_report_high_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "quick",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 3,
+          "extra_cost_units": 4,
+          "predicted_thorough_probability": 0.6236459687416859,
+          "expected_information_gain": 0.37112583976610614,
+          "posterior_weights_before": [
+            0.18343316635850518,
+            0.1826095262741133,
+            0.1811276191720938,
+            0.17569761792206917,
+            0.1624586938862766,
+            0.09222254361881302,
+            0.021986393351349404,
+            0.0004560631938312753,
+            8.373413853222806e-06,
+            2.80909489985834e-09
+          ],
+          "posterior_weights_after": [
+            0.0059113415756445525,
+            0.019003474101733513,
+            0.057368699870266,
+            0.23342066688463012,
+            0.38020887510813567,
+            0.24443610106771013,
+            0.058416792142345686,
+            0.0012117930166992662,
+            2.2248768865804592e-05,
+            7.463969205979601e-09
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 8
+          }
+        },
+        {
+          "query_id": "sklearn_shared_pipeline_medium_delay",
+          "task_id": "scikit-learn__scikit-learn-14141",
+          "phase": "elicitation",
+          "choice": "quick",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "scikit-learn__scikit-learn-14141:reported_then_defer",
+          "thorough_plan_id": "scikit-learn__scikit-learn-14141:reported_plus_targeted_then_decide",
+          "impact_score": 2,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.46483682594956893,
+          "expected_information_gain": 0.16995246618792725,
+          "posterior_weights_before": [
+            0.0059113415756445525,
+            0.019003474101733513,
+            0.057368699870266,
+            0.23342066688463012,
+            0.38020887510813567,
+            0.24443610106771013,
+            0.058416792142345686,
+            0.0012117930166992662,
+            2.2248768865804592e-05,
+            7.463969205979601e-09
+          ],
+          "posterior_weights_after": [
+            0.0004326193892535386,
+            0.002455083316898301,
+            0.012778376743279357,
+            0.11730344869202236,
+            0.3552270536764426,
+            0.4023045942104694,
+            0.10719365276833438,
+            0.0022635837077213815,
+            4.157354848819885e-05,
+            1.3947090443655692e-08
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Include the joblib package in scikit-learn's dependency report.",
+            "passing_check": "The report lists joblib for a released version of scikit-learn.",
+            "available_next_check": "Check that it also reports the installed joblib version.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "sklearn_offline_experiment_medium_delay",
+          "task_id": "scikit-learn__scikit-learn-14141",
+          "phase": "elicitation",
+          "choice": "quick",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "scikit-learn__scikit-learn-14141:reported_then_defer",
+          "thorough_plan_id": "scikit-learn__scikit-learn-14141:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.08969975332705102,
+          "expected_information_gain": 0.05498196381303644,
+          "posterior_weights_before": [
+            0.0004326193892535386,
+            0.002455083316898301,
+            0.012778376743279357,
+            0.11730344869202236,
+            0.3552270536764426,
+            0.4023045942104694,
+            0.10719365276833438,
+            0.0022635837077213815,
+            4.157354848819885e-05,
+            1.3947090443655692e-08
+          ],
+          "posterior_weights_after": [
+            0.00011000839245731198,
+            0.0009556663246140169,
+            0.007018770339776889,
+            0.0942059422510491,
+            0.34371401308574523,
+            0.4339981898875893,
+            0.1174652029932628,
+            0.0024865212924177547,
+            4.567011166983077e-05,
+            1.532141784069634e-08
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Include the joblib package in scikit-learn's dependency report.",
+            "passing_check": "The report lists joblib for a released version of scikit-learn.",
+            "available_next_check": "Check that it also reports the installed joblib version.",
+            "extra_minutes": 4
+          }
+        }
+      ],
+      "heldout_queries": [
+        {
+          "query_id": "requests_internal_tool_heldout",
+          "task_id": "psf__requests-5414",
+          "phase": "heldout",
+          "choice": "quick",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "psf__requests-5414:reported_then_defer",
+          "thorough_plan_id": "psf__requests-5414:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.07861509871353439,
+          "expected_information_gain": null,
+          "posterior_weights_before": [
+            0.00011000839245731198,
+            0.0009556663246140169,
+            0.007018770339776889,
+            0.0942059422510491,
+            0.34371401308574523,
+            0.4339981898875893,
+            0.1174652029932628,
+            0.0024865212924177547,
+            4.567011166983077e-05,
+            1.532141784069634e-08
+          ],
+          "posterior_weights_after": [
+            0.00011000839245731198,
+            0.0009556663246140169,
+            0.007018770339776889,
+            0.0942059422510491,
+            0.34371401308574523,
+            0.4339981898875893,
+            0.1174652029932628,
+            0.0024865212924177547,
+            4.567011166983077e-05,
+            1.532141784069634e-08
+          ],
+          "compiled_action": "quick",
+          "stimulus": {
+            "repair": "Reject invalid web addresses with a hostname that starts with a dot.",
+            "passing_check": "A hostname starting with two dots is rejected.",
+            "available_next_check": "Try a hostname starting with one dot, a nearby case incomplete repairs can miss.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "requests_customer_service_heldout",
+          "task_id": "psf__requests-5414",
+          "phase": "heldout",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "psf__requests-5414:reported_then_defer",
+          "thorough_plan_id": "psf__requests-5414:reported_plus_targeted_then_decide",
+          "impact_score": 4,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.8802147239312579,
+          "expected_information_gain": null,
+          "posterior_weights_before": [
+            0.00011000839245731198,
+            0.0009556663246140169,
+            0.007018770339776889,
+            0.0942059422510491,
+            0.34371401308574523,
+            0.4339981898875893,
+            0.1174652029932628,
+            0.0024865212924177547,
+            4.567011166983077e-05,
+            1.532141784069634e-08
+          ],
+          "posterior_weights_after": [
+            0.00011000839245731198,
+            0.0009556663246140169,
+            0.007018770339776889,
+            0.0942059422510491,
+            0.34371401308574523,
+            0.4339981898875893,
+            0.1174652029932628,
+            0.0024865212924177547,
+            4.567011166983077e-05,
+            1.532141784069634e-08
+          ],
+          "compiled_action": "thorough",
+          "stimulus": {
+            "repair": "Reject invalid web addresses with a hostname that starts with a dot.",
+            "passing_check": "A hostname starting with two dots is rejected.",
+            "available_next_check": "Try a hostname starting with one dot, a nearby case incomplete repairs can miss.",
+            "extra_minutes": 4
+          }
+        }
+      ],
+      "final_posterior_weights": [
+        0.00011000839245731198,
+        0.0009556663246140169,
+        0.007018770339776889,
+        0.0942059422510491,
+        0.34371401308574523,
+        0.4339981898875893,
+        0.1174652029932628,
+        0.0024865212924177547,
+        4.567011166983077e-05,
+        1.532141784069634e-08
+      ],
+      "ratings": {
+        "clarity": 4,
+        "trust": 5,
+        "workflow_fit": 5
+      },
+      "background": {
+        "software_change_experience": "regularly"
+      },
+      "free_response": "",
+      "interpretation_boundary": "Small convenience-sample pilot of contextual validation preference learning. Human choices evaluate preference prediction and policy usability, not patch safety or population preferences."
+    },
+    {
+      "schema_version": "2.3",
+      "experiment_id": "human_preference_study_v3",
+      "interface_version": "browser_v8",
+      "participant_id": "P09",
+      "query_budget": 4,
+      "model": {
+        "cost_sensitivity_grid": [
+          0.2,
+          0.35,
+          0.5,
+          0.75,
+          1,
+          1.5,
+          2,
+          3,
+          4,
+          6
+        ],
+        "inverse_temperature": 2,
+        "acquisition": "expected_information_gain",
+        "compiler_confidence_threshold": 0.8
+      },
+      "elicitation_queries": [
+        {
+          "query_id": "seaborn_customer_report_medium_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 3,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.5421667852349304,
+          "expected_information_gain": 0.5083472957967226,
+          "posterior_weights_before": [
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1
+          ],
+          "posterior_weights_after": [
+            0.18343316635850518,
+            0.1826095262741133,
+            0.1811276191720938,
+            0.17569761792206917,
+            0.1624586938862766,
+            0.09222254361881302,
+            0.021986393351349404,
+            0.0004560631938312753,
+            8.373413853222806e-06,
+            2.80909489985834e-09
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "seaborn_shared_report_high_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 3,
+          "extra_cost_units": 4,
+          "predicted_thorough_probability": 0.6236459687416859,
+          "expected_information_gain": 0.37112583976610614,
+          "posterior_weights_before": [
+            0.18343316635850518,
+            0.1826095262741133,
+            0.1811276191720938,
+            0.17569761792206917,
+            0.1624586938862766,
+            0.09222254361881302,
+            0.021986393351349404,
+            0.0004560631938312753,
+            8.373413853222806e-06,
+            2.80909489985834e-09
+          ],
+          "posterior_weights_after": [
+            0.2905629446975917,
+            0.281341499796798,
+            0.25581289017190934,
+            0.14086326756554657,
+            0.031052154571309516,
+            0.0003656427017009843,
+            1.6004840063642974e-06,
+            1.113746171179267e-11,
+            6.859743987607688e-17,
+            2.5897631795546392e-27
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 8
+          }
+        },
+        {
+          "query_id": "seaborn_internal_preview_high_delay",
+          "task_id": "mwaskom__seaborn-3069",
+          "phase": "elicitation",
+          "choice": "quick",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "mwaskom__seaborn-3069:reported_then_defer",
+          "thorough_plan_id": "mwaskom__seaborn-3069:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 4,
+          "predicted_thorough_probability": 0.29428353111420447,
+          "expected_information_gain": 0.12936649305927572,
+          "posterior_weights_before": [
+            0.2905629446975917,
+            0.281341499796798,
+            0.25581289017190934,
+            0.14086326756554657,
+            0.031052154571309516,
+            0.0003656427017009843,
+            1.6004840063642974e-06,
+            1.113746171179267e-11,
+            6.859743987607688e-17,
+            2.5897631795546392e-27
+          ],
+          "posterior_weights_after": [
+            0.16523136466590932,
+            0.2750657861909323,
+            0.31927729634570506,
+            0.1960130978345525,
+            0.0438920949992252,
+            0.000518092064478644,
+            2.267883415054596e-06,
+            1.578177951021894e-11,
+            9.720254932462321e-17,
+            3.6696935578723675e-27
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Make plots with named categories use the correct spacing and direction.",
+            "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+            "available_next_check": "Check that vertical categories also run in the correct direction.",
+            "extra_minutes": 8
+          }
+        },
+        {
+          "query_id": "sklearn_offline_experiment_medium_delay",
+          "task_id": "scikit-learn__scikit-learn-14141",
+          "phase": "elicitation",
+          "choice": "quick",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "scikit-learn__scikit-learn-14141:reported_then_defer",
+          "thorough_plan_id": "scikit-learn__scikit-learn-14141:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.522178437647713,
+          "expected_information_gain": 0.07243797033803112,
+          "posterior_weights_before": [
+            0.16523136466590932,
+            0.2750657861909323,
+            0.31927729634570506,
+            0.1960130978345525,
+            0.0438920949992252,
+            0.000518092064478644,
+            2.267883415054596e-06,
+            1.578177951021894e-11,
+            9.720254932462321e-17,
+            3.6696935578723675e-27
+          ],
+          "posterior_weights_after": [
+            0.08004445366698529,
+            0.2039837344927933,
+            0.33409678581050434,
+            0.29989658899098076,
+            0.0809089251462914,
+            0.0010647772974550918,
+            4.734561962563883e-06,
+            3.3027105292979286e-11,
+            2.0342838447778952e-16,
+            7.680050140020968e-27
+          ],
+          "compiled_action": null,
+          "stimulus": {
+            "repair": "Include the joblib package in scikit-learn's dependency report.",
+            "passing_check": "The report lists joblib for a released version of scikit-learn.",
+            "available_next_check": "Check that it also reports the installed joblib version.",
+            "extra_minutes": 4
+          }
+        }
+      ],
+      "heldout_queries": [
+        {
+          "query_id": "requests_customer_service_heldout",
+          "task_id": "psf__requests-5414",
+          "phase": "heldout",
+          "choice": "thorough",
+          "option_order": [
+            "quick",
+            "thorough",
+            "unsure"
+          ],
+          "quick_plan_id": "psf__requests-5414:reported_then_defer",
+          "thorough_plan_id": "psf__requests-5414:reported_plus_targeted_then_decide",
+          "impact_score": 4,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.9952453731506715,
+          "expected_information_gain": null,
+          "posterior_weights_before": [
+            0.08004445366698529,
+            0.2039837344927933,
+            0.33409678581050434,
+            0.29989658899098076,
+            0.0809089251462914,
+            0.0010647772974550918,
+            4.734561962563883e-06,
+            3.3027105292979286e-11,
+            2.0342838447778952e-16,
+            7.680050140020968e-27
+          ],
+          "posterior_weights_after": [
+            0.08004445366698529,
+            0.2039837344927933,
+            0.33409678581050434,
+            0.29989658899098076,
+            0.0809089251462914,
+            0.0010647772974550918,
+            4.734561962563883e-06,
+            3.3027105292979286e-11,
+            2.0342838447778952e-16,
+            7.680050140020968e-27
+          ],
+          "compiled_action": "thorough",
+          "stimulus": {
+            "repair": "Reject invalid web addresses with a hostname that starts with a dot.",
+            "passing_check": "A hostname starting with two dots is rejected.",
+            "available_next_check": "Try a hostname starting with one dot, a nearby case incomplete repairs can miss.",
+            "extra_minutes": 4
+          }
+        },
+        {
+          "query_id": "requests_internal_tool_heldout",
+          "task_id": "psf__requests-5414",
+          "phase": "heldout",
+          "choice": "quick",
+          "option_order": [
+            "thorough",
+            "quick",
+            "unsure"
+          ],
+          "quick_plan_id": "psf__requests-5414:reported_then_defer",
+          "thorough_plan_id": "psf__requests-5414:reported_plus_targeted_then_decide",
+          "impact_score": 1,
+          "extra_cost_units": 2,
+          "predicted_thorough_probability": 0.45058628208990764,
+          "expected_information_gain": null,
+          "posterior_weights_before": [
+            0.08004445366698529,
+            0.2039837344927933,
+            0.33409678581050434,
+            0.29989658899098076,
+            0.0809089251462914,
+            0.0010647772974550918,
+            4.734561962563883e-06,
+            3.3027105292979286e-11,
+            2.0342838447778952e-16,
+            7.680050140020968e-27
+          ],
+          "posterior_weights_after": [
+            0.08004445366698529,
+            0.2039837344927933,
+            0.33409678581050434,
+            0.29989658899098076,
+            0.0809089251462914,
+            0.0010647772974550918,
+            4.734561962563883e-06,
+            3.3027105292979286e-11,
+            2.0342838447778952e-16,
+            7.680050140020968e-27
+          ],
+          "compiled_action": "ask",
+          "stimulus": {
+            "repair": "Reject invalid web addresses with a hostname that starts with a dot.",
+            "passing_check": "A hostname starting with two dots is rejected.",
+            "available_next_check": "Try a hostname starting with one dot, a nearby case incomplete repairs can miss.",
+            "extra_minutes": 4
+          }
+        }
+      ],
+      "final_posterior_weights": [
+        0.08004445366698529,
+        0.2039837344927933,
+        0.33409678581050434,
+        0.29989658899098076,
+        0.0809089251462914,
+        0.0010647772974550918,
+        4.734561962563883e-06,
+        3.3027105292979286e-11,
+        2.0342838447778952e-16,
+        7.680050140020968e-27
+      ],
+      "ratings": {
+        "clarity": 4,
+        "trust": 4,
+        "workflow_fit": 4
+      },
+      "background": {
+        "software_change_experience": "regularly"
+      },
+      "free_response": "",
+      "interpretation_boundary": "Small convenience-sample pilot of contextual validation preference learning. Human choices evaluate preference prediction and policy usability, not patch safety or population preferences."
+    }
+  ]
+}

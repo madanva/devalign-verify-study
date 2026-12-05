@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "repository_disjoint_completion_aware_controller_v3",
+  "evaluation_mode": "frozen_repository_disjoint_requests_case_study",
+  "no_refitting": true,
+  "seed": 329,
+  "controller_evidence": "data/evaluation_v3/controller_evidence_requests_5414.json",
+  "controller_evidence_sha256": "9204d0a9dd90f1c0f686001d14be22b43e2683557ac4b894ace714765cabbcf5",
+  "preference_manifest": "configs/experiments/personalized_controller_v1.json",
+  "preference_manifest_sha256": "c60c1e99739b89f850c7678166d30af4d57de94182021429d8c34cb891654d07",
+  "risk_model": "configs/models/residual_risk_v2.json",
+  "risk_model_sha256": "242588f4e4a919d027e3fac27acd93033ca330c13fe2cce36f3bf73f92235dfb",
+  "normalized_probe_costs": {
+    "reported": 1.0,
+    "symptom": 1.14,
+    "causal_state_invariant": 1.01,
+    "bidirectional_metamorphic": 0.83
+  },
+  "evidence_depth_modules": {
+    "public_plus_symptom": ["symptom"],
+    "public_plus_causal": ["causal_state_invariant"],
+    "public_plus_bidirectional": ["bidirectional_metamorphic"],
+    "public_plus_full_diverse": ["causal_state_invariant", "bidirectional_metamorphic"],
+    "public_plus_symptom_and_diverse": [
+      "symptom",
+      "causal_state_invariant",
+      "bidirectional_metamorphic"
+    ]
+  },
+  "compiler": {
+    "hard_cost_cap": 6.0,
+    "accept_risk_ceiling": 0.15,
+    "mandatory_probe_ids": ["reported"]
+  },
+  "task_completion_values": [1.0, 5.0, 10.0, 20.0],
+  "primary_task_completion_value": 5.0,
+  "interpretation_boundary": "Single-task repository-disjoint case study on Requests 5414. User posteriors and residual-risk likelihoods were frozen before replay. Results illustrate personalized stopping under admitted evidence depths; they are not population-level calibration."
+}

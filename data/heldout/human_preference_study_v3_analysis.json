@@ -1,0 +1,566 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "human_preference_study_v3_analysis",
+  "n_participants": 9,
+  "n_participants_with_scored_heldout_choice": 9,
+  "statistical_unit": "participant",
+  "primary": {
+    "estimand": "participant_level_difference_in_heldout_log_loss_between_the_personalized_posterior_and_the_shared_prior",
+    "mean_log_loss_improvement": 0.39627537632231996,
+    "participant_bootstrap_95_percent_ci": [
+      0.2135100586772801,
+      0.5874048361739016
+    ],
+    "exact_sign_test": {
+      "positive": 9,
+      "negative": 0,
+      "ties": 0,
+      "two_sided_exact_p": 0.00390625
+    }
+  },
+  "secondary": {
+    "personalized_log_loss": 0.22705407566526256,
+    "shared_prior_log_loss": 0.6233294519875825,
+    "personalized_brier": 0.06645743962004684,
+    "shared_prior_brier": 0.2118525095556618,
+    "personalized_accuracy": 0.9444444444444444,
+    "shared_prior_accuracy": 0.7777777777777778,
+    "compiler_coverage": 0.5555555555555556,
+    "compiler_selective_accuracy": 1.0,
+    "posterior_entropy_reduction": 1.0415501426692086,
+    "posterior_mean_cost_sensitivity": 0.7220907184794512,
+    "unsure_response_rate": 0.0
+  },
+  "prespecified_sensitivity_analysis": [
+    {
+      "inverse_temperature": 1.0,
+      "impact_encoding": [
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "is_registered_primary_setting": false,
+      "n_participants": 9,
+      "mean_log_loss_improvement": 0.318314588738402,
+      "participant_bootstrap_95_percent_ci": [
+        0.14852177388919133,
+        0.4927628469474333
+      ],
+      "exact_sign_test": {
+        "positive": 9,
+        "negative": 0,
+        "ties": 0,
+        "two_sided_exact_p": 0.00390625
+      }
+    },
+    {
+      "inverse_temperature": 1.0,
+      "impact_encoding": [
+        1.0,
+        1.5,
+        2.0,
+        3.0
+      ],
+      "is_registered_primary_setting": false,
+      "n_participants": 9,
+      "mean_log_loss_improvement": 0.3533726331811177,
+      "participant_bootstrap_95_percent_ci": [
+        0.1578738550749884,
+        0.5522926601369837
+      ],
+      "exact_sign_test": {
+        "positive": 9,
+        "negative": 0,
+        "ties": 0,
+        "two_sided_exact_p": 0.00390625
+      }
+    },
+    {
+      "inverse_temperature": 1.0,
+      "impact_encoding": [
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "is_registered_primary_setting": false,
+      "n_participants": 9,
+      "mean_log_loss_improvement": 0.2293246695839679,
+      "participant_bootstrap_95_percent_ci": [
+        0.09678797325407028,
+        0.36732411712289204
+      ],
+      "exact_sign_test": {
+        "positive": 7,
+        "negative": 2,
+        "ties": 0,
+        "two_sided_exact_p": 0.1796875
+      }
+    },
+    {
+      "inverse_temperature": 2.0,
+      "impact_encoding": [
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "is_registered_primary_setting": true,
+      "n_participants": 9,
+      "mean_log_loss_improvement": 0.39627537632231985,
+      "participant_bootstrap_95_percent_ci": [
+        0.2135100586772799,
+        0.5874048361739015
+      ],
+      "exact_sign_test": {
+        "positive": 9,
+        "negative": 0,
+        "ties": 0,
+        "two_sided_exact_p": 0.00390625
+      }
+    },
+    {
+      "inverse_temperature": 2.0,
+      "impact_encoding": [
+        1.0,
+        1.5,
+        2.0,
+        3.0
+      ],
+      "is_registered_primary_setting": false,
+      "n_participants": 9,
+      "mean_log_loss_improvement": 0.4381741073402284,
+      "participant_bootstrap_95_percent_ci": [
+        0.21396371485711413,
+        0.6720805354953481
+      ],
+      "exact_sign_test": {
+        "positive": 9,
+        "negative": 0,
+        "ties": 0,
+        "two_sided_exact_p": 0.00390625
+      }
+    },
+    {
+      "inverse_temperature": 2.0,
+      "impact_encoding": [
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "is_registered_primary_setting": false,
+      "n_participants": 9,
+      "mean_log_loss_improvement": 0.29134114523152754,
+      "participant_bootstrap_95_percent_ci": [
+        0.14380655728341551,
+        0.4503636020753008
+      ],
+      "exact_sign_test": {
+        "positive": 7,
+        "negative": 2,
+        "ties": 0,
+        "two_sided_exact_p": 0.1796875
+      }
+    },
+    {
+      "inverse_temperature": 4.0,
+      "impact_encoding": [
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "is_registered_primary_setting": false,
+      "n_participants": 9,
+      "mean_log_loss_improvement": 0.4489881210452722,
+      "participant_bootstrap_95_percent_ci": [
+        0.25732559048758213,
+        0.653972324081281
+      ],
+      "exact_sign_test": {
+        "positive": 9,
+        "negative": 0,
+        "ties": 0,
+        "two_sided_exact_p": 0.00390625
+      }
+    },
+    {
+      "inverse_temperature": 4.0,
+      "impact_encoding": [
+        1.0,
+        1.5,
+        2.0,
+        3.0
+      ],
+      "is_registered_primary_setting": false,
+      "n_participants": 9,
+      "mean_log_loss_improvement": 0.4938226519285933,
+      "participant_bootstrap_95_percent_ci": [
+        0.24115107867333407,
+        0.7488451220674266
+      ],
+      "exact_sign_test": {
+        "positive": 7,
+        "negative": 2,
+        "ties": 0,
+        "two_sided_exact_p": 0.1796875
+      }
+    },
+    {
+      "inverse_temperature": 4.0,
+      "impact_encoding": [
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "is_registered_primary_setting": false,
+      "n_participants": 9,
+      "mean_log_loss_improvement": 0.3324411823781983,
+      "participant_bootstrap_95_percent_ci": [
+        0.17218503633584203,
+        0.5207129915325833
+      ],
+      "exact_sign_test": {
+        "positive": 9,
+        "negative": 0,
+        "ties": 0,
+        "two_sided_exact_p": 0.00390625
+      }
+    }
+  ],
+  "exploratory_baselines": {
+    "status": "exploratory_not_primary",
+    "personalized_vs_leave_one_participant_out_population": {
+      "mean_log_loss_improvement": 0.17326789642187979,
+      "participant_bootstrap_95_percent_ci": [
+        0.08216278265981278,
+        0.26277094050851246
+      ],
+      "exact_sign_test": {
+        "positive": 8,
+        "negative": 1,
+        "ties": 0,
+        "two_sided_exact_p": 0.0390625
+      }
+    },
+    "personalized_vs_mean_mismatched_customer": {
+      "mean_log_loss_improvement": 0.2669038041689648,
+      "participant_bootstrap_95_percent_ci": [
+        0.1600783385230067,
+        0.3773423399857085
+      ],
+      "exact_sign_test": {
+        "positive": 9,
+        "negative": 0,
+        "ties": 0,
+        "two_sided_exact_p": 0.00390625
+      }
+    },
+    "participants": [
+      {
+        "participant_id": "P01",
+        "personalized_log_loss": 0.16941285286287422,
+        "leave_one_participant_out_population_log_loss": 0.5228762284363505,
+        "mean_mismatched_customer_log_loss": 0.6801305556419263
+      },
+      {
+        "participant_id": "P02",
+        "personalized_log_loss": 0.301834751391723,
+        "leave_one_participant_out_population_log_loss": 0.34388737801967256,
+        "mean_mismatched_customer_log_loss": 0.34143627700249957
+      },
+      {
+        "participant_id": "P03",
+        "personalized_log_loss": 0.26690855308410205,
+        "leave_one_participant_out_population_log_loss": 0.38617352185332315,
+        "mean_mismatched_customer_log_loss": 0.6679435931142728
+      },
+      {
+        "participant_id": "P04",
+        "personalized_log_loss": 0.16941285286287422,
+        "leave_one_participant_out_population_log_loss": 0.5228762284363505,
+        "mean_mismatched_customer_log_loss": 0.6801305556419263
+      },
+      {
+        "participant_id": "P05",
+        "personalized_log_loss": 0.4009858305723969,
+        "leave_one_participant_out_population_log_loss": 0.35198362464295807,
+        "mean_mismatched_customer_log_loss": 0.6511839334282359
+      },
+      {
+        "participant_id": "P06",
+        "personalized_log_loss": 0.1241378801359775,
+        "leave_one_participant_out_population_log_loss": 0.3763962480748563,
+        "mean_mismatched_customer_log_loss": 0.3636483859094678
+      },
+      {
+        "participant_id": "P07",
+        "personalized_log_loss": 0.20422580362057774,
+        "leave_one_participant_out_population_log_loss": 0.3564830354586987,
+        "mean_mismatched_customer_log_loss": 0.3536373954738927
+      },
+      {
+        "participant_id": "P08",
+        "personalized_log_loss": 0.10473340506511439,
+        "leave_one_participant_out_population_log_loss": 0.39833410584239853,
+        "mean_mismatched_customer_log_loss": 0.36607394529332565
+      },
+      {
+        "participant_id": "P09",
+        "personalized_log_loss": 0.301834751391723,
+        "leave_one_participant_out_population_log_loss": 0.34388737801967256,
+        "mean_mismatched_customer_log_loss": 0.34143627700249957
+      }
+    ]
+  },
+  "context_response": {
+    "heldout_choice_counts": {
+      "requests_internal_tool_heldout": {
+        "quick": 5,
+        "thorough": 4,
+        "unsure": 0
+      },
+      "requests_customer_service_heldout": {
+        "quick": 0,
+        "thorough": 9,
+        "unsure": 0
+      }
+    },
+    "within_participant_direction": {
+      "more_thorough_for_customer": 5,
+      "same": 4,
+      "reverse": 0
+    },
+    "exact_paired_context_test": {
+      "method": "two_sided_exact_mcnemar",
+      "more_thorough_for_customer": 5,
+      "more_thorough_for_internal": 0,
+      "two_sided_exact_p": 0.0625
+    },
+    "interpretation": "Descriptive response to software context. The study does not identify a universal criticality policy."
+  },
+  "ratings": {
+    "clarity": 4.0,
+    "trust": 4.555555555555555,
+    "workflow_fit": 3.888888888888889
+  },
+  "software_change_experience_counts": {
+    "never": 0,
+    "sometimes": 1,
+    "regularly": 8
+  },
+  "participants": [
+    {
+      "participant_id": "P01",
+      "scored_heldout_choices": 2,
+      "heldout_coverage": 1.0,
+      "personalized_log_loss": 0.16941285286287422,
+      "shared_prior_log_loss": 0.9554029080148112,
+      "log_loss_improvement": 0.785990055151937,
+      "personalized_brier": 0.041080638538098055,
+      "shared_prior_brier": 0.3605841486716991,
+      "personalized_accuracy": 1.0,
+      "shared_prior_accuracy": 0.5,
+      "compiler_coverage": 0.5,
+      "compiler_selective_accuracy": 1.0,
+      "posterior_entropy_reduction": 1.4554617718239955,
+      "posterior_mean_cost_sensitivity": 0.26508368178407116,
+      "unsure_response_rate": 0.0,
+      "ratings": {
+        "clarity": 4,
+        "trust": 5,
+        "workflow_fit": 5
+      },
+      "software_change_experience": "regularly"
+    },
+    {
+      "participant_id": "P02",
+      "scored_heldout_choices": 2,
+      "heldout_coverage": 1.0,
+      "personalized_log_loss": 0.301834751391723,
+      "shared_prior_log_loss": 0.3576706871657996,
+      "log_loss_improvement": 0.055835935774076584,
+      "personalized_brier": 0.10152530204204109,
+      "shared_prior_brier": 0.09286719826283195,
+      "personalized_accuracy": 1.0,
+      "shared_prior_accuracy": 1.0,
+      "compiler_coverage": 0.5,
+      "compiler_selective_accuracy": 1.0,
+      "posterior_entropy_reduction": 0.8379473842036731,
+      "posterior_mean_cost_sensitivity": 0.5618895927698436,
+      "unsure_response_rate": 0.0,
+      "ratings": {
+        "clarity": 4,
+        "trust": 5,
+        "workflow_fit": 3
+      },
+      "software_change_experience": "sometimes"
+    },
+    {
+      "participant_id": "P03",
+      "scored_heldout_choices": 2,
+      "heldout_coverage": 1.0,
+      "personalized_log_loss": 0.26690855308410205,
+      "shared_prior_log_loss": 0.9554029080148112,
+      "log_loss_improvement": 0.6884943549307092,
+      "personalized_brier": 0.08500267104282504,
+      "shared_prior_brier": 0.3605841486716991,
+      "personalized_accuracy": 1.0,
+      "shared_prior_accuracy": 0.5,
+      "compiler_coverage": 0.5,
+      "compiler_selective_accuracy": 1.0,
+      "posterior_entropy_reduction": 0.9518166903282239,
+      "posterior_mean_cost_sensitivity": 0.40629516689321754,
+      "unsure_response_rate": 0.0,
+      "ratings": {
+        "clarity": 4,
+        "trust": 4,
+        "workflow_fit": 3
+      },
+      "software_change_experience": "regularly"
+    },
+    {
+      "participant_id": "P04",
+      "scored_heldout_choices": 2,
+      "heldout_coverage": 1.0,
+      "personalized_log_loss": 0.16941285286287422,
+      "shared_prior_log_loss": 0.9554029080148112,
+      "log_loss_improvement": 0.785990055151937,
+      "personalized_brier": 0.041080638538098055,
+      "shared_prior_brier": 0.3605841486716991,
+      "personalized_accuracy": 1.0,
+      "shared_prior_accuracy": 0.5,
+      "compiler_coverage": 0.5,
+      "compiler_selective_accuracy": 1.0,
+      "posterior_entropy_reduction": 1.4554617718239955,
+      "posterior_mean_cost_sensitivity": 0.26508368178407116,
+      "unsure_response_rate": 0.0,
+      "ratings": {
+        "clarity": 4,
+        "trust": 5,
+        "workflow_fit": 4
+      },
+      "software_change_experience": "regularly"
+    },
+    {
+      "participant_id": "P05",
+      "scored_heldout_choices": 2,
+      "heldout_coverage": 1.0,
+      "personalized_log_loss": 0.4009858305723969,
+      "shared_prior_log_loss": 0.9554029080148112,
+      "log_loss_improvement": 0.5544170774424143,
+      "personalized_brier": 0.15093901995213346,
+      "shared_prior_brier": 0.3605841486716991,
+      "personalized_accuracy": 0.5,
+      "shared_prior_accuracy": 0.5,
+      "compiler_coverage": 0.5,
+      "compiler_selective_accuracy": 1.0,
+      "posterior_entropy_reduction": 0.8379473842036731,
+      "posterior_mean_cost_sensitivity": 0.5618895927698436,
+      "unsure_response_rate": 0.0,
+      "ratings": {
+        "clarity": 4,
+        "trust": 3,
+        "workflow_fit": 2
+      },
+      "software_change_experience": "regularly"
+    },
+    {
+      "participant_id": "P06",
+      "scored_heldout_choices": 2,
+      "heldout_coverage": 1.0,
+      "personalized_log_loss": 0.1241378801359775,
+      "shared_prior_log_loss": 0.3576706871657996,
+      "log_loss_improvement": 0.2335328070298221,
+      "personalized_brier": 0.02068556729725791,
+      "shared_prior_brier": 0.09286719826283195,
+      "personalized_accuracy": 1.0,
+      "shared_prior_accuracy": 1.0,
+      "compiler_coverage": 0.5,
+      "compiler_selective_accuracy": 1.0,
+      "posterior_entropy_reduction": 1.080172226840041,
+      "posterior_mean_cost_sensitivity": 0.9052992417971535,
+      "unsure_response_rate": 0.0,
+      "ratings": {
+        "clarity": 4,
+        "trust": 5,
+        "workflow_fit": 5
+      },
+      "software_change_experience": "regularly"
+    },
+    {
+      "participant_id": "P07",
+      "scored_heldout_choices": 2,
+      "heldout_coverage": 1.0,
+      "personalized_log_loss": 0.20422580362057774,
+      "shared_prior_log_loss": 0.3576706871657996,
+      "log_loss_improvement": 0.15344488354522184,
+      "personalized_brier": 0.04601339407362504,
+      "shared_prior_brier": 0.09286719826283195,
+      "personalized_accuracy": 1.0,
+      "shared_prior_accuracy": 1.0,
+      "compiler_coverage": 0.5,
+      "compiler_selective_accuracy": 1.0,
+      "posterior_entropy_reduction": 0.8758720710720491,
+      "posterior_mean_cost_sensitivity": 1.6595815488406396,
+      "unsure_response_rate": 0.0,
+      "ratings": {
+        "clarity": 4,
+        "trust": 5,
+        "workflow_fit": 4
+      },
+      "software_change_experience": "regularly"
+    },
+    {
+      "participant_id": "P08",
+      "scored_heldout_choices": 2,
+      "heldout_coverage": 1.0,
+      "personalized_log_loss": 0.10473340506511439,
+      "shared_prior_log_loss": 0.3576706871657996,
+      "log_loss_improvement": 0.2529372821006852,
+      "personalized_brier": 0.01026442305430176,
+      "shared_prior_brier": 0.09286719826283195,
+      "personalized_accuracy": 1.0,
+      "shared_prior_accuracy": 1.0,
+      "compiler_coverage": 1.0,
+      "compiler_selective_accuracy": 1.0,
+      "posterior_entropy_reduction": 1.0413245995235534,
+      "posterior_mean_cost_sensitivity": 1.3118043669063761,
+      "unsure_response_rate": 0.0,
+      "ratings": {
+        "clarity": 4,
+        "trust": 5,
+        "workflow_fit": 5
+      },
+      "software_change_experience": "regularly"
+    },
+    {
+      "participant_id": "P09",
+      "scored_heldout_choices": 2,
+      "heldout_coverage": 1.0,
+      "personalized_log_loss": 0.301834751391723,
+      "shared_prior_log_loss": 0.3576706871657996,
+      "log_loss_improvement": 0.055835935774076584,
+      "personalized_brier": 0.10152530204204109,
+      "shared_prior_brier": 0.09286719826283195,
+      "personalized_accuracy": 1.0,
+      "shared_prior_accuracy": 1.0,
+      "compiler_coverage": 0.5,
+      "compiler_selective_accuracy": 1.0,
+      "posterior_entropy_reduction": 0.8379473842036731,
+      "posterior_mean_cost_sensitivity": 0.5618895927698436,
+      "unsure_response_rate": 0.0,
+      "ratings": {
+        "clarity": 4,
+        "trust": 4,
+        "workflow_fit": 4
+      },
+      "software_change_experience": "regularly"
+    }
+  ],
+  "ready_for_pilot_table": true,
+  "interpretation_boundary": "Small convenience-sample pilot. Report participant-level paired outcomes and abstention. Do not interpret as population preference or patch-safety evidence."
+}

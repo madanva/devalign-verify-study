@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "manifest_id": "human_preference_study_v3_manifest",
+  "human_participant_ids": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09"
+  ],
+  "notes": [
+    "Analysis reads deidentified records from data/heldout/human_preference_study_v3_public.json.",
+    "The public release contains only deidentified study records."
+  ]
+}

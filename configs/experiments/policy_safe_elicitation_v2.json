@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "policy_safe_elicitation_v2",
+  "scientific_role": "post-confirmatory exploratory extension",
+  "parent_commit": "1d3bea1e464cf54a2211db98d5951eeaea578741",
+  "frozen_inputs": {
+    "preference_config": {
+      "path": "configs/experiments/preference_learning_suite.json",
+      "sha256": "b0675566b434b8ddf5b20678772577f5defad62f3e147ed343456e2a345f9dba"
+    },
+    "decision_focused_v1_config": {
+      "path": "configs/experiments/decision_focused_elicitation_v1.json",
+      "sha256": "84f9b51b8ec878e6af780d641222dba3e88dda0453456b30713b9fb047eef382"
+    },
+    "decision_focused_v1_result": {
+      "path": "data/heldout/decision_focused_elicitation_v1.json",
+      "sha256": "f60125bd8c8eae5bc1bc9ba5572470485e3126da3216c33dc2e5a60d8db7319e"
+    }
+  },
+  "seed": 3292,
+  "replications": 500,
+  "query_budgets": [0, 1, 2, 3, 4, 5, 6, 8, 10],
+  "acquisition_methods": [
+    "random_without_replacement",
+    "expected_information_gain",
+    "expected_policy_regret_reduction",
+    "policy_disagreement_with_answerability"
+  ],
+  "query_catalogs": [
+    "frozen_unique_pairs",
+    "repeat_enabled_pairs",
+    "feasible_validation_plan_pairs"
+  ],
+  "response_generators": {
+    "well_specified_bradley_terry": {
+      "inverse_temperatures": [1.0, 2.0, 4.0]
+    },
+    "bradley_terry_with_lapse": {
+      "inverse_temperatures": [1.0, 2.0, 4.0],
+      "lapse_probabilities": [0.1, 0.25]
+    },
+    "deterministic_with_flip": {
+      "flip_probabilities": [0.0, 0.1, 0.25]
+    }
+  },
+  "inference_models": {
+    "fixed_bradley_terry": {
+      "inverse_temperature": 2.0,
+      "lapse_probability": 0.0
+    },
+    "nuisance_aware_grid": {
+      "inverse_temperatures": [1.0, 2.0, 4.0, 8.0],
+      "lapse_probabilities": [0.0, 0.1, 0.25]
+    }
+  },
+  "answerability": {
+    "human_response_entropy_penalty": 0.05,
+    "query_cost": 0.005,
+    "allow_indifference": false,
+    "interpretation": "The score subtracts posterior expected response entropy conditional on a preference point. It does not use the simulated user's hidden parameters."
+  },
+  "safe_compiler": {
+    "primary_policy_probability_threshold": 0.9,
+    "reported_policy_probability_thresholds": [0.7, 0.8, 0.9, 0.95],
+    "primary_posterior_regret_quantile": 0.9,
+    "primary_maximum_regret": 0.05,
+    "fallback_policy": "balanced",
+    "fallback_action": "install_shared_risk_constrained_environment",
+    "forbidden_action": "weaken_shared_residual_risk_ceiling"
+  },
+  "primary_estimand": "mean_true_downstream_policy_regret_at_equal_query_budget",
+  "primary_budget": 4,
+  "secondary_metrics": [
+    "exact_policy_recovery",
+    "unsupported_personalization_rate",
+    "personalization_coverage",
+    "fallback_rate",
+    "heldout_choice_accuracy",
+    "heldout_log_loss",
+    "preference_parameter_error",
+    "query_count",
+    "query_cost",
+    "risk_coverage_curve"
+  ],
+  "minimum_reporting_slices": [
+    "per_user",
+    "per_response_generator",
+    "per_inference_model",
+    "per_query_catalog",
+    "per_acquisition_method",
+    "per_query_budget"
+  ],
+  "success_criteria": {
+    "method": "At the primary budget, policy disagreement with answerability has lower mean true policy regret than expected information gain under the well-specified and lapse response generators, without higher query cost.",
+    "safety": "At the primary threshold, the safe compiler lowers unsupported personalization relative to forced compilation and reports the resulting coverage and fallback tradeoff.",
+    "systems": "Every query in the feasible validation-plan catalog maps to two provenance-recorded executable plans. Abstract feature vectors cannot satisfy the systems criterion."
+  },
+  "failure_reporting": [
+    "Report a null or negative comparison without retuning this manifest.",
+    "Report any response-model slice in which safety or regret degrades.",
+    "Report catalog coverage and unavailable executable comparisons.",
+    "Do not promote simulated results to human-subject claims.",
+    "Do not revise repository-disjoint v3 claims from this extension."
+  ],
+  "interpretation_boundary": "Exploratory study designed after decision-focused elicitation v1. The study tests safe personalization and policy-aligned querying in simulation plus provenance-grounded validation-plan construction. It is not preregistered confirmatory evidence, a human-subject estimate, a formal correctness guarantee, or a reopening of repository-disjoint v3."
+}

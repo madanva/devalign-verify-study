@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "decision_focused_preference_elicitation_v1",
+  "scientific_role": "post-confirmatory exploratory extension",
+  "base_preference_config": "configs/experiments/preference_learning_suite.json",
+  "base_preference_config_sha256": "b0675566b434b8ddf5b20678772577f5defad62f3e147ed343456e2a345f9dba",
+  "seed": 3290,
+  "replications": 100,
+  "query_budgets": [0, 1, 2, 3, 4, 5, 6],
+  "label_flip_probabilities": [0.0, 0.1, 0.25],
+  "acquisition_methods": [
+    "random",
+    "expected_information_gain",
+    "expected_policy_regret_reduction"
+  ],
+  "primary_metric": "true_downstream_policy_regret",
+  "secondary_metrics": [
+    "policy_recovery",
+    "heldout_choice_accuracy",
+    "heldout_log_loss",
+    "preference_parameter_error"
+  ],
+  "primary_comparison": "expected_policy_regret_reduction versus expected_information_gain at equal query budget",
+  "interpretation_boundary": "Exploratory simulated-user analysis designed after the repository-disjoint v3 results. It tests decision-focused elicitation over the already frozen certificate and policy spaces. It is not confirmatory evidence and is not a human-subject estimate."
+}

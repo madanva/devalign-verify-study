@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "human_preference_study_v3",
+  "scientific_role": "human pilot of active contextual preference learning and executable validation-policy compilation",
+  "protocol": "docs/human_preference_study_v3.md",
+  "target_n": 9,
+  "stretch_n": 12,
+  "elicitation_budget": 4,
+  "heldout_query_count": 2,
+  "preference_model": {
+    "cost_sensitivity_grid": [0.2, 0.35, 0.5, 0.75, 1.0, 1.5, 2.0, 3.0, 4.0, 6.0],
+    "inverse_temperature": 2.0,
+    "acquisition": "expected_information_gain",
+    "compiler_confidence_threshold": 0.8,
+    "unsure_response": "record_and_skip_update"
+  },
+  "plans": {
+    "quick": {
+      "label": "Leave the repair pending",
+      "modules": ["reported"],
+      "participant_description": "Run the reported test, then defer the repair without accepting it."
+    },
+    "thorough": {
+      "label": "Run the additional checks now",
+      "modules": ["reported", "targeted"],
+      "participant_description": "Run the passing check and a task-specific check for a nearby failure case before deciding whether to accept the repair."
+    }
+  },
+  "task_evidence": {
+    "mwaskom__seaborn-3069": {
+      "repair": "Make plots with named categories use the correct spacing and direction.",
+      "passing_check": "Horizontal categories use the correct range and hide their grid lines.",
+      "available_next_check": "Check that vertical categories also run in the correct direction.",
+      "sources": [
+        "configs/admission/assets/mwaskom__seaborn-3069/public_nominal_x_axis.patch",
+        "data/heldout/probe_generator_v2.json"
+      ]
+    },
+    "scikit-learn__scikit-learn-14141": {
+      "repair": "Include the joblib package in scikit-learn's dependency report.",
+      "passing_check": "The report lists joblib for a released version of scikit-learn.",
+      "available_next_check": "Check that it also reports the installed joblib version.",
+      "sources": [
+        "configs/admission/assets/scikit-learn__scikit-learn-14141/public_joblib_release.patch",
+        "data/heldout/probe_generator_v2.json"
+      ]
+    },
+    "psf__requests-5414": {
+      "repair": "Reject invalid web addresses with a hostname that starts with a dot.",
+      "passing_check": "A hostname starting with two dots is rejected.",
+      "available_next_check": "Try a hostname starting with one dot, a nearby case incomplete repairs can miss.",
+      "sources": [
+        "configs/admission/assets/psf__requests-5414/public_double_leading_dot.patch",
+        "data/evaluation_v3/admitted_probes/symptom/psf__requests-5414.json"
+      ]
+    }
+  },
+  "elicitation_queries": [
+    {
+      "query_id": "seaborn_internal_preview_high_delay",
+      "task_id": "mwaskom__seaborn-3069",
+      "context": "An internal chart preview that can be rerun if the repair is incomplete.",
+      "impact_score": 1.0,
+      "quick_minutes": 2,
+      "thorough_minutes": 10,
+      "extra_cost_units": 4.0
+    },
+    {
+      "query_id": "sklearn_offline_experiment_medium_delay",
+      "task_id": "scikit-learn__scikit-learn-14141",
+      "context": "An offline model experiment. An incomplete repair would waste one run but would not reach users.",
+      "impact_score": 1.0,
+      "quick_minutes": 3,
+      "thorough_minutes": 7,
+      "extra_cost_units": 2.0
+    },
+    {
+      "query_id": "seaborn_shared_report_high_delay",
+      "task_id": "mwaskom__seaborn-3069",
+      "context": "A shared reporting job used by one team. An incomplete repair could delay the next report.",
+      "impact_score": 3.0,
+      "quick_minutes": 2,
+      "thorough_minutes": 10,
+      "extra_cost_units": 4.0
+    },
+    {
+      "query_id": "sklearn_shared_pipeline_medium_delay",
+      "task_id": "scikit-learn__scikit-learn-14141",
+      "context": "A scheduled data pipeline used by several teammates. A failure would interrupt their work.",
+      "impact_score": 2.0,
+      "quick_minutes": 3,
+      "thorough_minutes": 7,
+      "extra_cost_units": 2.0
+    },
+    {
+      "query_id": "seaborn_customer_report_medium_delay",
+      "task_id": "mwaskom__seaborn-3069",
+      "context": "A customer-facing report. An incomplete repair could publish an incorrect visualization.",
+      "impact_score": 3.0,
+      "quick_minutes": 2,
+      "thorough_minutes": 6,
+      "extra_cost_units": 2.0
+    },
+    {
+      "query_id": "sklearn_production_pipeline_low_delay",
+      "task_id": "scikit-learn__scikit-learn-14141",
+      "context": "A production prediction pipeline. An incomplete repair could affect live decisions.",
+      "impact_score": 2.0,
+      "quick_minutes": 3,
+      "thorough_minutes": 5,
+      "extra_cost_units": 1.0
+    },
+    {
+      "query_id": "seaborn_public_release_low_delay",
+      "task_id": "mwaskom__seaborn-3069",
+      "context": "A public library release used by downstream projects. A regression would require a follow-up release.",
+      "impact_score": 3.0,
+      "quick_minutes": 2,
+      "thorough_minutes": 4,
+      "extra_cost_units": 1.0
+    },
+    {
+      "query_id": "sklearn_high_impact_service_low_delay",
+      "task_id": "scikit-learn__scikit-learn-14141",
+      "context": "A high-impact production service with costly failures and a tested rollback path.",
+      "impact_score": 4.0,
+      "quick_minutes": 3,
+      "thorough_minutes": 5,
+      "extra_cost_units": 1.0
+    }
+  ],
+  "heldout_queries": [
+    {
+      "query_id": "requests_internal_tool_heldout",
+      "task_id": "psf__requests-5414",
+      "context": "An internal data-fetching tool. An incomplete repair would interrupt one analyst and can be rolled back.",
+      "impact_score": 1.0,
+      "quick_minutes": 4,
+      "thorough_minutes": 8,
+      "extra_cost_units": 2.0
+    },
+    {
+      "query_id": "requests_customer_service_heldout",
+      "task_id": "psf__requests-5414",
+      "context": "A customer-facing service that sends authenticated requests. An incomplete repair could affect live traffic.",
+      "impact_score": 4.0,
+      "quick_minutes": 4,
+      "thorough_minutes": 8,
+      "extra_cost_units": 2.0
+    }
+  ],
+  "primary_estimand": "participant_level_difference_in_heldout_log_loss_between_the_personalized_posterior_and_the_shared_prior",
+  "secondary_metrics": [
+    "heldout_choice_accuracy",
+    "heldout_brier_score",
+    "selective_policy_accuracy",
+    "compiler_coverage",
+    "posterior_entropy_reduction",
+    "unsure_response_rate",
+    "clarity_rating",
+    "trust_rating",
+    "workflow_fit_rating"
+  ],
+  "prespecified_sensitivity_analyses": {
+    "inverse_temperatures": [1.0, 2.0, 4.0],
+    "impact_encodings": [
+      [1.0, 2.0, 3.0, 4.0],
+      [1.0, 1.5, 2.0, 3.0],
+      [1.0, 2.0, 4.0, 8.0]
+    ],
+    "purpose": "Check whether held-out conclusions depend on the fixed response-noise or ordinal impact encoding."
+  }
+}
